@@ -2,6 +2,7 @@
 
 | Tag | Entscheidung | Top-Idee | Thema |
 |---|---|---|---|
+| [[2026-11-29]] | JA | US Dollar Index | Die Märkte sind weiterhin von extremer Angst (Fear & Greed 11/100) geprägt, was zu Verkäuf |
 | [[2026-11-28]] | WARTEN | US Dollar Index (DXY) | Die Märkte bewegen sich weiterhin im Zeichen hoher Angst und Unsicherheit, wobei geopoliti |
 | [[2026-11-27]] | JA | US Dollar Index | Die Märkte sind von extremer Angst geprägt, was zu breiten Verkäufen bei Aktien und den me |
 | [[2026-11-26]] | JA | US Dollar Index (DXY) | Die Märkte bewegen sich weiterhin im Zeichen hoher Unsicherheit und Angst. Geopolitische R |

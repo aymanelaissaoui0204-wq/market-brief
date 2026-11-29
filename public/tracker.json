@@ -1,14 +1,14 @@
 {
-  "stand": "2026-11-28T13:55:37.037Z",
+  "stand": "2026-11-29T13:58:09.597Z",
   "budget": 50,
   "zusammenfassung": {
-    "gesamt": 93,
+    "gesamt": 95,
     "geschlossen": 48,
     "ziel": 6,
     "stop": 42,
     "abgelaufen": 0,
-    "nichtAusgeloest": 14,
-    "laufend": 31,
+    "nichtAusgeloest": 15,
+    "laufend": 32,
     "trefferquote": 12.5,
     "summeEur": -144.82,
     "schnittEur": -3.02,
@@ -28,6 +28,38 @@
     }
   },
   "prognosen": [
+    {
+      "id": "2026-11-29#1",
+      "datum": "2026-11-29",
+      "asset": "US Dollar Index",
+      "basiswert": "DXY",
+      "symbol": "DX-Y.NYB",
+      "ueberzeugung": "hoch",
+      "einstieg": 104.2,
+      "stop": 103.7,
+      "ziel": 105.5,
+      "gewinnEur": -1.38,
+      "verlustEur": 2.24,
+      "kette": "Geopolitische Unsicherheit ↑ → Kapitalflucht in sichere Häfen (USD) ↑ → DXY steigt",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
+    {
+      "id": "2026-11-29#2",
+      "datum": "2026-11-29",
+      "asset": "Erdgas",
+      "basiswert": "Erdgas",
+      "symbol": "NG=F",
+      "ueberzeugung": "mittel",
+      "einstieg": 3.55,
+      "stop": 3.35,
+      "ziel": 4.1,
+      "gewinnEur": 5.75,
+      "verlustEur": 4.82,
+      "kette": "Energieunsicherheit (Naher Osten, Russland) ↑ + drohender Winter ↑ → Nachfrage nach Erdgas ↑ → Erdgaspreis steigt",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
     {
       "id": "2026-11-28#1",
       "datum": "2026-11-28",
@@ -159,8 +191,8 @@
       "kette": "Extreme Marktangst (Fear & Greed) → Suche nach alternativen Wertspeichern (wie Krypto) → Bitcoin steigt",
       "status": "laeuft",
       "seit": "2026-11-27",
-      "tage": 2,
-      "ergebnisEur": -4
+      "tage": 3,
+      "ergebnisEur": -3.52
     },
     {
       "id": "2026-11-25#1",
@@ -425,8 +457,8 @@
       "gewinnEur": 6.14,
       "verlustEur": 4.71,
       "kette": "Fallende Goldpreise, steigende Zinsen und geopolitische Unsicherheit → Kapitalabzug aus risikoreichen Anlagen wie Krypto → Bitcoin fällt → Günstigerer Einstiegspunkt für langfristig orientierte Investoren → Bitcoin erholt sich.",
-      "status": "offen",
-      "info": "Einstieg noch nicht ausgelöst."
+      "status": "nicht_ausgeloest",
+      "info": "Einstieg innerhalb von 10 Handelstagen nie erreicht."
     },
     {
       "id": "2026-11-18#1",
@@ -966,7 +998,7 @@
       "status": "laeuft",
       "seit": "2026-11-09",
       "tage": 14,
-      "ergebnisEur": -3.99
+      "ergebnisEur": -1.92
     },
     {
       "id": "2026-11-05#1",
