@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-11-30",
+    "datum": "Montag, 30. November 2026",
+    "analyseOk": true,
+    "thema": "Die Märkte sind von extremer Angst (Fear & Greed 19/100) geprägt, was zu Verkäufen bei Aktien und vielen Rohstoffen führt. Der US-Dollar profitiert als sicherer",
+    "entscheidung": "JA",
+    "top": "US Dollar Index (DXY)",
+    "fg": 19,
+    "news": 20,
+    "chancen": 3
+  },
+  {
     "date": "2026-11-29",
     "datum": "Sonntag, 29. November 2026",
     "analyseOk": true,
