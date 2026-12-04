@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-04",
+    "datum": "Freitag, 4. Dezember 2026",
+    "analyseOk": true,
+    "thema": "Die Märkte zeigen sich weiterhin nervös, mit einem starken US-Dollar als sicherem Hafen inmitten globaler Unsicherheiten und spezifischer Unternehmensnachrichte",
+    "entscheidung": "JA",
+    "top": "US Dollar Index (DXY)",
+    "fg": 6,
+    "news": 22,
+    "chancen": 3
+  },
+  {
     "date": "2026-12-03",
     "datum": "Donnerstag, 3. Dezember 2026",
     "analyseOk": true,
