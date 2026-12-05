@@ -2,6 +2,7 @@
 
 | Tag | Entscheidung | Top-Idee | Thema |
 |---|---|---|---|
+| [[2026-12-05]] | JA | US Dollar Index | Die Märkte sind von extremer Angst geprägt (Fear & Greed 9/100), was zu breiten Verkäufen  |
 | [[2026-12-04]] | JA | US Dollar Index (DXY) | Die Märkte zeigen sich weiterhin nervös, mit einem starken US-Dollar als sicherem Hafen in |
 | [[2026-12-03]] | JA | US Dollar Index | Die Märkte sind nervös, geprägt von geopolitischen Spannungen im Nahen Osten, die die Ener |
 | [[2026-12-02]] | JA | US Dollar Index | Die Märkte bewegen sich weiterhin im Zeichen hoher Angst (Fear & Greed Index bei 12/100),  |
