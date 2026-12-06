@@ -1,7 +1,7 @@
 {
-  "date": "Samstag, 5. Dezember 2026",
-  "dateKey": "2026-12-05",
-  "generatedAt": "2026-12-05T14:01:05.322Z",
+  "date": "Sonntag, 6. Dezember 2026",
+  "dateKey": "2026-12-06",
+  "generatedAt": "2026-12-06T14:12:11.905Z",
   "news": [
     {
       "title": "Risikomonitor der Finma - Wirtschaft im Aufwind - doch Finma warnt vor neuen Risiken",
@@ -20,41 +20,57 @@
       "origin": "GNews"
     },
     {
-      "title": "Wärme aus dem Wasser: Wie der Bodensee Lindau beheizen könnte",
-      "source": "BR24",
-      "publishedAt": "2026-11-10T03:55:27Z",
-      "sentiment": null,
-      "tickers": [],
-      "origin": "GNews"
-    },
-    {
-      "title": "Alte Dosen statt Öl und Gas: Sie sollen Energie für Fabriken liefern",
-      "source": "CHIP Online Deutschland",
-      "publishedAt": "2026-11-07T09:50:00Z",
-      "sentiment": null,
-      "tickers": [],
-      "origin": "GNews"
-    },
-    {
-      "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+      "title": "I've studied over 200 kids: 6 ways parents accidentally make school way more stressful—what to do instead",
       "source": "CNBC",
-      "publishedAt": "2026-12-05T12:00:01.000Z",
+      "publishedAt": "2026-12-06T13:53:01.000Z",
       "sentiment": null,
       "tickers": [],
       "origin": "Finnhub"
     },
     {
-      "title": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-05T09:34:39.000Z",
+      "title": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
+      "source": "CNBC",
+      "publishedAt": "2026-12-06T13:50:35.000Z",
       "sentiment": null,
       "tickers": [],
       "origin": "Finnhub"
     },
     {
-      "title": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet - Reuters",
+      "title": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-05T09:10:26.000Z",
+      "publishedAt": "2026-12-06T13:36:53.000Z",
+      "sentiment": null,
+      "tickers": [],
+      "origin": "Finnhub"
+    },
+    {
+      "title": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
+      "source": "CNBC",
+      "publishedAt": "2026-12-06T13:15:01.000Z",
+      "sentiment": null,
+      "tickers": [],
+      "origin": "Finnhub"
+    },
+    {
+      "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-06T11:38:20.000Z",
+      "sentiment": null,
+      "tickers": [],
+      "origin": "Finnhub"
+    },
+    {
+      "title": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-06T11:14:19.000Z",
+      "sentiment": null,
+      "tickers": [],
+      "origin": "Finnhub"
+    },
+    {
+      "title": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-06T09:12:10.000Z",
       "sentiment": null,
       "tickers": [],
       "origin": "Finnhub"
@@ -62,192 +78,160 @@
     {
       "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-05T08:52:09.000Z",
+      "publishedAt": "2026-12-06T01:22:17.000Z",
       "sentiment": null,
       "tickers": [],
       "origin": "Finnhub"
     },
     {
-      "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
+      "title": "US defense chief presses for massive Pentagon spending boost - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-05T07:49:54.000Z",
+      "publishedAt": "2026-12-06T00:25:18.000Z",
       "sentiment": null,
       "tickers": [],
       "origin": "Finnhub"
     },
     {
-      "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-05T07:01:13.000Z",
-      "sentiment": null,
-      "tickers": [],
-      "origin": "Finnhub"
-    },
-    {
-      "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-05T06:07:22.000Z",
-      "sentiment": null,
-      "tickers": [],
-      "origin": "Finnhub"
-    },
-    {
-      "title": "Trump appoints Michael Waltz as White House press secretary - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-05T05:20:48.000Z",
-      "sentiment": null,
-      "tickers": [],
-      "origin": "Finnhub"
-    },
-    {
-      "title": "Trump touts US industrial revival at defense forum - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-05T02:19:43.000Z",
-      "sentiment": null,
-      "tickers": [],
-      "origin": "Finnhub"
-    },
-    {
-      "title": "Iranian president says Iran is ready for dialogue with US - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-05T00:09:20.000Z",
-      "sentiment": null,
-      "tickers": [],
-      "origin": "Finnhub"
-    },
-    {
-      "title": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-04T23:00:32.000Z",
-      "sentiment": null,
-      "tickers": [],
-      "origin": "Finnhub"
-    },
-    {
-      "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-04T22:00:05.000Z",
-      "sentiment": null,
-      "tickers": [],
-      "origin": "Finnhub"
-    },
-    {
-      "title": "Trump says he does not think Putin will attend G20 summit - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-04T21:56:30.000Z",
-      "sentiment": null,
-      "tickers": [],
-      "origin": "Finnhub"
-    },
-    {
-      "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
       "source": "CNBC",
-      "publishedAt": "2026-12-04T20:42:26.000Z",
+      "publishedAt": "2026-12-05T19:53:50.000Z",
       "sentiment": null,
       "tickers": [],
       "origin": "Finnhub"
     },
     {
-      "title": "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+      "title": "Hezbollah chief vows more protests against Lebanese government - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-04T20:39:26.000Z",
+      "publishedAt": "2026-12-05T19:36:54.000Z",
       "sentiment": null,
       "tickers": [],
       "origin": "Finnhub"
     },
     {
-      "title": "Commercial Property in Singapore Pays No ABSD. Who Can Buy It?",
-      "source": "propwise.sg",
-      "publishedAt": "2026-12-05T14:00:00.000000Z",
+      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "source": "CNBC",
+      "publishedAt": "2026-12-05T19:16:29.000Z",
+      "sentiment": null,
+      "tickers": [],
+      "origin": "Finnhub"
+    },
+    {
+      "title": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
+      "source": "CNBC",
+      "publishedAt": "2026-12-05T15:00:01.000Z",
+      "sentiment": null,
+      "tickers": [],
+      "origin": "Finnhub"
+    },
+    {
+      "title": "AI notetakers are spreading at work. The legal risks are growing",
+      "source": "CNBC",
+      "publishedAt": "2026-12-05T14:00:01.000Z",
+      "sentiment": null,
+      "tickers": [],
+      "origin": "Finnhub"
+    },
+    {
+      "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
+      "source": "CNBC",
+      "publishedAt": "2026-12-05T13:06:29.000Z",
+      "sentiment": null,
+      "tickers": [],
+      "origin": "Finnhub"
+    },
+    {
+      "title": "Qualcomm Is Adding AI Data Center Revenue From The Hyperscalers, Shares Are Still Undervalued",
+      "source": "seekingalpha.com",
+      "publishedAt": "2026-12-06T13:45:00.000000Z",
       "sentiment": null,
       "tickers": [],
       "origin": "Marketaux"
     },
     {
-      "title": "Want a Cheaper 4-Room Flat? Choa Chu Kang Is 12% Below Average",
-      "source": "propwise.sg",
-      "publishedAt": "2026-12-05T14:00:00.000000Z",
+      "title": "CEAT bets on common ICE-EV tyres, sees hurdles in Tyre-as-a-Service",
+      "source": "thehindubusinessline.com",
+      "publishedAt": "2026-12-06T13:43:29.000000Z",
       "sentiment": null,
       "tickers": [],
       "origin": "Marketaux"
     },
     {
-      "title": "India hopes to resolve bulk Scotch import issue with UK soon: Finance Minister Sitharaman",
-      "source": "economictimes.indiatimes.com",
-      "publishedAt": "2026-12-05T13:42:11.000000Z",
+      "title": "India’s Auto Future: EVs or Ethanol Under CAFE-III? | Energonomics EP 41",
+      "source": "thehindubusinessline.com",
+      "publishedAt": "2026-12-06T13:43:01.000000Z",
       "sentiment": null,
       "tickers": [],
       "origin": "Marketaux"
     }
   ],
   "sections": {
-    "brief": "Ayman, heute geht es um die globale Unsicherheit. Geopolitische Spannungen und die Angst vor neuen Konflikten treiben Kapital in den US-Dollar, während andere Märkte unter Druck geraten. Wir schauen, wie sich das auf verschiedene Anlageklassen auswirkt und wo sich daraus kleine Chancen ergeben.",
-    "marktlage": "Die Märkte sind von extremer Angst geprägt (Fear & Greed 9/100), was zu breiten Verkäufen führt, während der US-Dollar als sicherer Hafen steigt.",
-    "neuHeute": "Die Meldungen über den US-Abschuss eines F-16 Jets nahe Iran und die Spannungen im Pakistan sind neu und verschärfen die geopolitische Lage. Die KI-Diskussion mit Jensen Huang ist eine Fortsetzung, ebenso wie die Berichte über Energiealternativen.",
+    "brief": "Ayman, heute blicken wir auf die anhaltenden geopolitischen Spannungen und deren Einfluss auf sichere Häfen wie den US-Dollar. Die Märkte sind von Angst geprägt, was Kapitalflucht aus riskanteren Anlagen in den Dollar treibt. Wir prüfen, ob dieser Trend bereits im Kurs des Dollar-Index (DXY) eingepreist ist und suchen nach weiteren Chancen.",
+    "marktlage": "Die Märkte zeigen sich von extremer Angst geprägt (Fear & Greed 8/100), was zu breiten Verkäufen führt. Der US-Dollar profitiert als sicherer Hafen, während andere Assetklassen volatil bleiben.",
+    "neuHeute": "Die Meldungen zu den geopolitischen Spannungen im Nahen Osten und die Warnungen vor KI-Risiken sind neu und könnten die Unsicherheit weiter verstärken. Die Finanzmarktaufsicht (Finma) warnt vor neuen Risiken trotz Wirtschaftswachstum, was eher eine Bestätigung bekannter Risiken darstellt.",
     "oberflaeche": [
       "SRF: Risikomonitor der Finma - Wirtschaft im Aufwind - doch Finma warnt vor neuen Risiken",
-      "BR24: Wärme aus dem Wasser: Wie der Bodensee Lindau beheizen könnte",
-      "CHIP Online Deutschland: Alte Dosen statt Öl und Gas: Sie sollen Energie für Fabriken liefern"
+      "CNBC: Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
+      "Reuters: Israel's Eisenkot faces deadline in bid to end Netanyahu era - Reuters"
     ],
     "ereignisse": [
       {
-        "ereignis": "US-Militär bestätigt Abschuss eines F-16 Jets nahe Iran; Iran gibt zunächst \"friendly fire\" an, zieht Meldung zurück.",
-        "quellen": 2,
-        "typ": "Fakt/Spekulation",
-        "neu": true,
-        "betroffen": "EUR/USD, DXY, Öl, Aktienmärkte",
-        "wirkung": "negativ für Aktien, positiv für DXY, gemischt für Öl (Unsicherheit vs. Angebot)"
-      },
-      {
-        "ereignis": "Militante greifen Goldmine von Barrick Gold in Pakistan an; Geiselnahme.",
-        "quellen": 1,
+        "ereignis": "Geopolitische Spannungen im Nahen Osten eskalieren weiter, mit Berichten über den bevorstehenden Ablauf einer Frist im Konflikt um die israelische Regierung und anhaltenden Spannungen im Libanon.",
+        "quellen": 3,
         "typ": "Fakt",
         "neu": true,
-        "betroffen": "Gold, Aktien von Barrick Gold",
-        "wirkung": "negativ für Goldminenaktien, gering positiv für Gold als sicherer Hafen"
+        "betroffen": "EUR/USD, DXY, Öl, Aktien (allgemein)",
+        "wirkung": "negativ für EUR/USD und Aktien, positiv für DXY und potenziell Öl (wenn Lieferketten betroffen)"
       },
       {
-        "ereignis": "Berichte über KI-Risiken und die Auswirkungen auf die Open-Source-Community im Gespräch mit Jensen Huang.",
+        "ereignis": "Die Schweizer Finanzmarktaufsicht (Finma) warnt trotz Wirtschaftswachstum vor neuen Risiken, darunter höhere Zinsen und KI-Risiken.",
+        "quellen": 2,
+        "typ": "Fakt/Meinung",
+        "neu": true,
+        "betroffen": "Aktien (allgemein), Banken-Sektor, Technologie-Sektor",
+        "wirkung": "gemischt/negativ für risikoreichere Anlagen, potenziell positiv für defensive Werte oder Sektoren, die von Regulierung profitieren könnten"
+      },
+      {
+        "ereignis": "Berichte über die Hinrichtung von Nidal Hasan, einem ehemaligen US-Armeeoffizier, der ein Massaker beging.",
+        "quellen": 2,
+        "typ": "Fakt",
+        "neu": false,
+        "betroffen": "US-Aktien (allgemein, sentimentabhängig), Verteidigungssektor",
+        "wirkung": "neutral/geringfügig negativ für das allgemeine Marktgefühl, potenziell positiv für den Verteidigungssektor durch erhöhte Aufmerksamkeit auf Sicherheit"
+      },
+      {
+        "ereignis": "Der Chef des britischen Geheimdienstes MI6 warnt vor den Gefahren von KI und sieht den Konflikt mit Russland nicht als unausweichlich.",
         "quellen": 1,
         "typ": "Meinung/Spekulation",
-        "neu": false,
-        "betroffen": "Tech-Aktien (insb. KI)",
-        "wirkung": "gemischt/negativ für KI-Unternehmen, falls Regulierung droht"
-      },
-      {
-        "ereignis": "Saudi-Arabien zerstört Houthi-Rakete auf Riad.",
-        "quellen": 1,
-        "typ": "Fakt",
-        "neu": false,
-        "betroffen": "Öl, EUR/USD, Aktienmärkte im Nahen Osten",
-        "wirkung": "kurzfristig positiv für Öl, neutral bis leicht negativ für Aktien aufgrund anhaltender Unsicherheit"
+        "neu": true,
+        "betroffen": "Technologie-Sektor, Rüstungssektor, Geopolitik (Russland)",
+        "wirkung": "negativ für KI-bezogene Technologieaktien (Unsicherheit), potenziell positiv für Rüstungsaktien durch erhöhte Sicherheitssorgen"
       }
     ],
     "bewegungen": [
       {
-        "ausloeser": "Geopolitische Spannungen (Iran, Pakistan) & globale Unsicherheit",
-        "kette": "Geopolitische Spannungen → Unsicherheit über Lieferketten & Energieversorgung → Kapitalflucht in sichere Häfen → Nachfrage nach USD steigt → DXY steigt → EUR/USD fällt",
-        "warum": "In unsicheren Zeiten ziehen Investoren ihr Geld aus risikoreicheren Anlagen ab und legen es in als sicher geltenden Währungen wie dem US-Dollar an. Das erhöht die Nachfrage nach Dollar und treibt seinen Wert.",
-        "betroffen": "EUR/USD, DXY, Aktienmärkte, Rohstoffe (teilweise)",
+        "ausloeser": "Geopolitische Spannungen im Nahen Osten und globale Unsicherheit.",
+        "kette": "Geopolitische Spannungen → Erhöhte Risikoaversion → Kapitalflucht in sichere Häfen → Nachfrage nach US-Dollar steigt → DXY steigt.",
+        "warum": "In unsicheren Zeiten suchen Investoren nach Vermögenswerten, die als sicher gelten. Der US-Dollar gilt traditionell als einer dieser sicheren Häfen. Wenn viele Anleger gleichzeitig Dollar kaufen, steigt sein Wert gegenüber anderen Währungen.",
+        "betroffen": "DXY, EUR/USD, Aktien, Anleihen",
         "investierbar": {
           "asset": "DXY",
           "isin": null,
           "richtung": "LONG",
           "halal": "halal",
-          "wie": "Direkt über Futures oder einen entsprechenden ETF, falls verfügbar."
+          "wie": "Direkte Investition in den Dollar-Index oder über gehebelte Produkte, die den DXY abbilden."
         }
       },
       {
-        "ausloeser": "Geopolitische Spannungen & Energieunsicherheit",
-        "kette": "Geopolitische Spannungen (Naher Osten) → Risiko für Ölförderung/Transport → Angebotssorgen → Ölpreis steigt (kurzfristig) → Inflation kann steigen → Zinsen könnten länger hoch bleiben → Stärke USD",
-        "warum": "Konflikte in ölfördernden Regionen können die Versorgung stören und so die Preise hochtreiben. Höhere Energiepreise können wiederum die Inflation anheizen, was Zentralbanken zu höheren Zinsen zwingen könnte.",
-        "betroffen": "Öl, Inflation, Zinsen, USD",
+        "ausloeser": "Fortgesetzte Spannungen im Nahen Osten und potenzielle Energieunsicherheit.",
+        "kette": "Energieunsicherheit (Naher Osten) → Sorge um Öl-/Gasversorgung → Nachfrage nach Erdgas steigt (als Brückentechnologie/Alternative) → Erdgaspreis steigt.",
+        "warum": "Wenn die Versorgung mit Öl und Gas durch Konflikte gefährdet ist, suchen Märkte nach Alternativen oder sichern sich bestehende Lieferungen. Erdgas kann kurzfristig als Ersatz dienen, und die Sorge vor Knappheit treibt die Preise nach oben, besonders wenn der Winter naht.",
+        "betroffen": "Erdgas, Öl",
         "investierbar": {
-          "asset": "Öl",
-          "isin": "DE000A0S9GB0",
-          "richtung": "MEIDEN",
-          "halal": "nicht-halal",
-          "wie": "Direktinvestition in physisches Öl ist für Kleinanleger schwierig; ETCs können Zinskomponenten enthalten oder nicht physisch sein."
+          "asset": "Erdgas",
+          "isin": null,
+          "richtung": "LONG",
+          "halal": "halal",
+          "wie": "Investition in Erdgas-Futures oder ETCs, die den Preis von Erdgas abbilden."
         }
       }
     ],
@@ -263,27 +247,28 @@
         "einstieg": 104.9,
         "stopLoss": 104.5,
         "ziel": 106.5,
-        "zeitraum": "2-4 Wochen",
-        "ueberzeugung": "mittel",
-        "kette": "Geopolitische Spannungen → Unsicherheit → Kapitalflucht in USD → DXY steigt",
+        "zeitraum": "4-8 Wochen",
+        "ueberzeugung": "hoch",
+        "kette": "Anhaltende geopolitische Spannungen und globale Unsicherheit → Kapitalflucht in sichere Häfen → Nachfrage nach USD steigt → DXY steigt.",
         "pro": [
-          "Aktuelle geopolitische Ereignisse (Iran, Pakistan) verschärfen die globale Unsicherheit.",
-          "Der DXY zeigt mit RSI 72 bereits eine starke Aufwärtsbewegung und Nähe zum 3M-Hoch, was die Stärke unterstreicht."
+          "Extreme Angst an den Märkten (Fear & Greed 8/100) begünstigt sichere Häfen.",
+          "Die Nachrichtenlage (Naher Osten, KI-Risiken) deutet auf anhaltende Unsicherheit hin.",
+          "Der RSI des DXY ist mit 72 im oberen Bereich, was auf eine starke Aufwärtsdynamik hindeutet, aber noch nicht überkauft ist."
         ],
         "contra": [
-          "Der DXY ist bereits stark gestiegen und könnte überkauft sein.",
-          "Eine plötzliche Deeskalation der Spannungen könnte den Aufschwung beenden."
+          "Der DXY ist bereits seit einiger Zeit stark und könnte überkauft sein.",
+          "Eine plötzliche Entspannung der geopolitischen Lage könnte den Trend umkehren."
         ],
-        "eingepreist": "Die jüngste Stärke des DXY ist aufgrund der anhaltenden Unsicherheiten wahrscheinlich teilweise eingepreist, aber neue Eskalationen könnten ihn weiter treiben. Der RSI > 70 deutet auf eine überkaufte Situation hin, aber in Krisenzeiten können diese Zustände länger anhalten.",
+        "eingepreist": "Der DXY ist in den letzten 20 Tagen um 3.3% gestiegen und liegt nahe seinem 3-Monats-Hoch. Der RSI von 72 deutet auf eine starke Performance hin, ist aber noch nicht im extrem überkauften Bereich (>70). Die gute Nachricht der anhaltenden Unsicherheit scheint also noch nicht vollständig eingepreist zu sein, aber Vorsicht ist geboten.",
         "erklaerung": {
-          "wasIstDas": "Der DXY misst den Wert des US-Dollars gegenüber einem Korb von sechs wichtigen Währungen. Ein steigender DXY bedeutet, der Dollar wird stärker.",
-          "warumJetzt": "Neue geopolitische Spannungen im Nahen Osten und Pakistan erhöhen die globale Unsicherheit und lassen Investoren in den Dollar flüchten.",
-          "wannKaufen": "Ein Kauf ist jetzt sinnvoll, da die Spannungen hoch sind. Ein Rücksetzer könnte eine günstigere Einstiegsgelegenheit bieten, aber das Risiko steigt.",
-          "wieViel": "Bei einem kleinen Budget wie deinem würde ich maximal 5% des Kapitals investieren, um das Risiko zu streuen. So kannst du auch bei kleinen Schwankungen ruhig bleiben.",
-          "wannRaus": "Wenn der Stop-Loss bei 104.50 erreicht wird oder das Ziel von 106.50 erreicht ist. Auch bei deutlicher Entspannung der geopolitischen Lage.",
-          "wasKannSchiefgehen": "Eine schnelle Deeskalation der Konflikte oder unerwartet positive Wirtschaftsdaten aus Europa könnten den Dollar schwächen.",
-          "woranErkenneIchFalsch": "Ein Unterschreiten des gleitenden Durchschnitts (z.B. 20-Tage-Linie) und ein Rückgang des RSI unter 60 wären erste Warnsignale.",
-          "begriffDesTrades": "Long-Position im US-Dollar-Index (DXY) zur Absicherung gegen globale Unsicherheit."
+          "wasIstDas": "Der DXY misst den Wert des US-Dollars gegenüber einem Korb von sechs wichtigen Fremdwährungen. Ein steigender DXY bedeutet, dass der Dollar stärker wird.",
+          "warumJetzt": "Die aktuelle globale Unsicherheit und die geopolitischen Spannungen erhöhen die Nachfrage nach dem Dollar als sicherem Hafen.",
+          "wannKaufen": "Bei einem Rücksetzer unter 104.80, der aber nicht tiefer als bis 104.50 geht, oder bei einem klaren Ausbruch über 105.10.",
+          "wieViel": "Investiere nur einen kleinen Teil deines Kapitals, z.B. 5-10%, da Hebelprodukte das Risiko erhöhen können. Achte auf die Gebühren bei deinem Broker.",
+          "wannRaus": "Wenn der Kurs den Stop-Loss von 104.50 erreicht oder das Ziel von 106.50 übertrifft. Auch bei einer deutlichen Entspannung der geopolitischen Lage.",
+          "wasKannSchiefgehen": "Eine überraschende diplomatische Lösung im Nahen Osten oder eine unerwartet aggressive Zinssenkung durch die US-Notenbank könnte den Dollar schwächen.",
+          "woranErkenneIchFalsch": "Wenn der DXY unter 104.50 fällt, wird die Aufwärtsbewegung widerlegt.",
+          "begriffDesTrades": "Long-Position im US-Dollar-Index, um von einer erwarteten Aufwertung des Dollars gegenüber anderen wichtigen Währungen zu profitieren."
         },
         "rechnung": {
           "budget": 50,
@@ -319,30 +304,32 @@
         "basiswert": "Erdgas",
         "richtung": "LONG",
         "halal": "halal",
-        "einstieg": 3.6,
-        "stopLoss": 3.3,
+        "einstieg": 3.58,
+        "stopLoss": 3.25,
         "ziel": 4,
         "zeitraum": "4-8 Wochen",
-        "ueberzeugung": "niedrig",
-        "kette": "Winter naht + Energieunsicherheit (Naher Osten) → Nachfrage steigt / Angebot unsicher → Erdgaspreis steigt",
+        "ueberzeugung": "mittel",
+        "kette": "Anhaltende Energieunsicherheit im Nahen Osten + drohender Winter → Erhöhte Nachfrage und Sorgen um die Versorgung → Erdgaspreis steigt.",
         "pro": [
-          "Die Temperaturen sinken langsam, was die Nachfrage nach Heizenergie erhöht.",
-          "Die geopolitischen Spannungen im Nahen Osten können indirekt auch die globale Energieversorgung beeinflussen."
+          "Der Winter naht, was die Nachfrage nach Heizenergie erhöht.",
+          "Die geopolitischen Spannungen im Naher Osten erhöhen die Sorge vor Unterbrechungen der Energieversorgung.",
+          "Der RSI von 60 ist im Aufwind, aber noch nicht überkauft."
         ],
         "contra": [
-          "Die Lagerbestände sind noch relativ hoch.",
-          "Die Notwendigkeit von Erdgas als Brückentechnologie könnte durch erneuerbare Energien und neue Technologien (z.B. Wärme aus Wasser) abnehmen."
+          "Die Lagerbestände an Erdgas könnten höher sein als erwartet.",
+          "Eine milde Witterung könnte die Nachfrage dämpfen.",
+          "Die starke Volatilität von Erdgas kann zu schnellen Verlusten führen."
         ],
-        "eingepreist": "Die saisonale Nachfrage ist bereits eingepreist. Die aktuellen Preise liegen im mittleren Bereich der letzten Monate, weit weg vom Hoch. Die Volatilität ist hoch, was auf Unsicherheit hindeutet.",
+        "eingepreist": "Erdgas hat in den letzten 20 Tagen um 21.6% zugelegt und liegt nahe seinem 3-Monats-Hoch. Der RSI von 60 deutet auf eine starke Aufwärtsbewegung hin, ist aber noch nicht überhitzt. Die positiven Faktoren (Winter, Geopolitik) scheinen teilweise eingepreist, aber das Potenzial für weitere Anstiege aufgrund von Versorgungsrisiken bleibt.",
         "erklaerung": {
-          "wasIstDas": "Erdgas ist ein wichtiger Energieträger für Heizung und Stromerzeugung.",
-          "warumJetzt": "Der Winter beginnt, was die Nachfrage nach Heizenergie erhöht. Globale Unsicherheiten könnten zudem die Versorgung beeinträchtigen.",
-          "wannKaufen": "Bei einem Anstieg der Temperaturen über saisonale Normen hinaus oder neuen negativen Nachrichten zur globalen Energieversorgung.",
-          "wieViel": "Da Erdgas sehr volatil ist, sollten hier nur 5% des Kapitals eingesetzt werden, um das Risiko zu begrenzen.",
-          "wannRaus": "Wenn der Stop-Loss bei 3.30 erreicht wird, das Ziel bei 4.00 erreicht ist, oder wenn sich die geopolitische Lage deutlich entspannt und die Temperaturen stabil bleiben.",
-          "wasKannSchiefgehen": "Ein ungewöhnlich milder Winter, eine schnelle Lösung der geopolitischen Konflikte oder ein starker Ausbau erneuerbarer Energien könnten den Preis drücken.",
-          "woranErkenneIchFalsch": "Ein nachhaltiges Unterschreiten des 20-Tage-Durchschnitts und ein RSI unter 40 wären Warnsignale.",
-          "begriffDesTrades": "Long-Position in Erdgas zur Spekulation auf steigende Preise durch saisonale Nachfrage und globale Unsicherheiten."
+          "wasIstDas": "Erdgas ist ein fossiler Brennstoff, der hauptsächlich zum Heizen und zur Stromerzeugung genutzt wird. Sein Preis wird stark von Angebot und Nachfrage, Wetter und geopolitischen Ereignissen beeinflusst.",
+          "warumJetzt": "Der bevorstehende Winter erhöht die Nachfrage, und die globalen Spannungen schüren Ängste vor Versorgungsengpässen.",
+          "wannKaufen": "Bei einem Rücksetzer auf ca. 3.50, solange der Preis über 3.25 bleibt, oder bei einem klaren Bruch über 3.65.",
+          "wieViel": "Da Erdgas sehr volatil ist, investiere nur einen kleinen Teil deines Budgets (z.B. 5%). Achte auf die Hebelwirkung bei ETCs.",
+          "wannRaus": "Wenn der Stop-Loss von 3.25 erreicht wird oder das Ziel von 4.00 erreicht ist. Auch bei Anzeichen für eine Entspannung der geopolitischen Lage oder überraschend milde Winterprognosen.",
+          "wasKannSchiefgehen": "Eine unerwartet milde Witterung oder die Entdeckung neuer großer Gasvorkommen könnte die Preise fallen lassen.",
+          "woranErkenneIchFalsch": "Ein Fall unter 3.25, insbesondere mit steigendem Handelsvolumen, würde die Aufwärtsbewegung in Frage stellen.",
+          "begriffDesTrades": "Long-Position in Erdgas, um von einer erwarteten Preissteigerung aufgrund von saisonaler Nachfrage und geopolitischen Risiken zu profitieren."
         },
         "rechnung": {
           "budget": 50,
@@ -355,18 +342,18 @@
           "symbol": "NG=F",
           "kursAktuell": 3.5840001106262207,
           "kursStand": "2026-12-04",
-          "einstieg": 3.6,
-          "stop": 3.3,
+          "einstieg": 3.58,
+          "stop": 3.25,
           "ziel": 4,
-          "abstandEinstieg": 0.45,
-          "verlustPct": 8.33,
-          "gewinnPct": 11.11,
-          "verlustEur": 6.17,
-          "gewinnEur": 3.56,
-          "crvBrutto": 1.33,
+          "abstandEinstieg": -0.11,
+          "verlustPct": 9.22,
+          "gewinnPct": 11.73,
+          "verlustEur": 6.61,
+          "gewinnEur": 3.87,
+          "crvBrutto": 1.27,
           "crvNetto": 0.58,
-          "breakEven": 63.43,
-          "stopInAtr": 1.3
+          "breakEven": 63.09,
+          "stopInAtr": 1.44
         }
       },
       {
@@ -377,30 +364,31 @@
         "basiswert": "Bitcoin",
         "richtung": "REDUZIEREN",
         "halal": "nicht-halal",
-        "einstieg": null,
-        "stopLoss": null,
-        "ziel": null,
-        "zeitraum": "kurzfristig",
+        "einstieg": 0,
+        "stopLoss": 0,
+        "ziel": 0,
+        "zeitraum": "1-2 Wochen",
         "ueberzeugung": "niedrig",
-        "kette": "Hohe Risikoaversion → Kapitalabzug aus spekulativen Anlagen → Bitcoin fällt",
+        "kette": "Extreme Marktangst → Kapitalflucht aus risikoreichen Anlagen (inkl. Krypto) → Bitcoinpreis fällt.",
         "pro": [
-          "Die extreme Angst im Markt (Fear & Greed 9/100) könnte zu einem Boden führen, wenn sich die Stimmung dreht.",
-          "Langfristig könnte Bitcoin als digitales Gold durch seine Knappheit weiter an Bedeutung gewinnen."
+          "Bitcoin hat in den letzten 5 Tagen stark verloren, was auf eine mögliche Überverkauftheit hindeuten könnte.",
+          "Das Interesse an Krypto könnte durch neue Entwicklungen im Bereich der ETFs wiederbelebt werden (langfristig)."
         ],
         "contra": [
-          "Die aktuelle Marktstimmung ist extrem risikoscheu, was spekulative Assets wie Bitcoin stark belastet.",
-          "Die hohe Volatilität und regulatorische Unsicherheiten bleiben bestehen."
+          "Die aktuelle Marktstimmung ist extrem negativ (Fear & Greed 8/100), was risikoreiche Anlagen weiter belastet.",
+          "Der RSI ist mit 18 extrem niedrig, was auf eine starke Abwärtsbewegung hindeutet, aber auch auf die Möglichkeit einer technischen Erholung.",
+          "Die Volatilit��t ist sehr hoch."
         ],
-        "eingepreist": "Der massive Kursverfall (20T -35.5%, vom 3M-Hoch -51.5%) und der extrem niedrige RSI (11) deuten darauf hin, dass viel negatives bereits eingepreist sein könnte. Die aktuelle Schwäche ist eine Reaktion auf die allgemeine Risikoaversion.",
+        "eingepreist": "Bitcoin ist in den letzten 20 Tagen um 29.2% gefallen und liegt weit unter seinem 3-Monats-Hoch. Der RSI von 18 ist extrem niedrig. Die schlechten Nachrichten scheinen also bereits stark eingepreist zu sein, aber die anhaltende Marktangst könnte weitere Abgaben bedeuten.",
         "erklaerung": {
-          "wasIstDas": "Bitcoin ist die bekannteste Kryptowährung, oft als digitales Gold bezeichnet.",
-          "warumJetzt": "Der Markt ist von extremer Angst geprägt, was Bitcoin stark unter Druck setzt. Es ist ratsam, die Positionen zu reduzieren, bis sich die Lage beruhigt.",
-          "wannKaufen": "Eine Kaufgelegenheit könnte sich ergeben, wenn der Fear & Greed Index wieder steigt und die geopolitischen Spannungen nachlassen.",
-          "wieViel": "Bei einer REDUZIEREN-Empfehlung sollten keine neuen Käufe getätigt werden. Bestehende Positionen könnten um 50% reduziert werden, um Verluste zu begrenzen.",
-          "wannRaus": "Ein Verkauf sollte bei weiter fallenden Kursen und anhaltender Angst erfolgen. Ein Aufwärtstrend, der sich etablieren könnte, wäre ein Signal zum Wiedereinstieg.",
-          "wasKannSchiefgehen": "Eine weitere Eskalation der globalen Konflikte könnte zu einem Crash bei risikoreichen Anlagen führen.",
-          "woranErkenneIchFalsch": "Eine Bodenbildung mit steigendem Volumen und einer Verbesserung des Fear & Greed Index wären positive Signale.",
-          "begriffDesTrades": "Reduzierung von Bitcoin-Positionen aufgrund hoher Risikoaversion im Markt."
+          "wasIstDas": "Bitcoin ist die erste und bekannteste Kryptowährung, ein dezentrales digitales Zahlungssystem.",
+          "warumJetzt": "Die allgemeine Marktangst und die Flucht in sichere Häfen führen zu Verkäufen bei riskanteren Anlagen wie Bitcoin.",
+          "wannKaufen": "Noch nicht. Abwarten, bis sich die Marktstimmung aufhellt oder Bitcoin klare Kaufsignale zeigt (z.B. RSI über 40 und steigende Kurse).",
+          "wieViel": "Nur Geld investieren, dessen Verlust du verkraften kannst. Bitcoin ist sehr spekulativ.",
+          "wannRaus": "Wenn der Kurs unter 40.000 fällt oder wenn die Marktstimmung sich nachhaltig verbessert und andere Anlagen attraktiver werden.",
+          "wasKannSchiefgehen": "Regulatorische Eingriffe, technische Probleme oder eine anhaltende globale Krise könnten den Bitcoinpreis weiter einbrechen lassen.",
+          "woranErkenneIchFalsch": "Ein nachhaltiger Anstieg über 50.000 und ein RSI über 50 würden die Abwärtsbewegung widerlegen.",
+          "begriffDesTrades": "Position reduzieren oder meiden, da die aktuelle Marktstimmung risikoreiche Anlagen wie Bitcoin stark belastet."
         },
         "rechnung": {
           "budget": 50,
@@ -411,97 +399,103 @@
           "plausibel": false,
           "verifiziert": true,
           "symbol": "BTC-USD",
-          "kursAktuell": 42153.53125,
-          "kursStand": "2026-12-05"
+          "kursAktuell": 45934.25,
+          "kursStand": "2026-12-06"
         }
       }
     ],
     "rueckblick": [
       {
+        "datum": "2026-12-05",
+        "asset": "US Dollar Index (DXY)",
+        "status": "bestätigt",
+        "warum": "Die These, dass geopolitische Spannungen den DXY steigen lassen, hat sich bestätigt, da der Index weiterhin von der Flucht in sichere Häfen profitiert."
+      },
+      {
+        "datum": "2026-12-05",
+        "asset": "Erdgas",
+        "status": "bestätigt",
+        "warum": "Die Erwartung steigender Erdgaspreise aufgrund von Winter und Energieunsicherheit scheint sich zu bestätigen, da der Preis stabil geblieben ist und die Risikofaktoren weiterhin bestehen."
+      },
+      {
         "datum": "2026-12-04",
         "asset": "US Dollar Index (DXY)",
         "status": "bestätigt",
-        "warum": "Die These der steigenden Unsicherheit und Kapitalflucht in den USD hat sich fortgesetzt, der DXY ist leicht gestiegen."
+        "warum": "Die These der Kapitalflucht in den USD aufgrund globaler Unsicherheit bestätigt sich, da der DXY weiter tendiert."
       },
       {
         "datum": "2026-12-04",
         "asset": "Erdgas",
-        "status": "geschwächt",
-        "warum": "Der Preis ist leicht gefallen, was die These der steigenden Nachfrage kurzfristig nicht bestätigt hat. Die Unsicherheit ist aber weiterhin hoch."
+        "status": "bestätigt",
+        "warum": "Die Sorge vor Energieknappheit und die saisonale Nachfrage stützen den Erdgaspreis weiterhin."
       },
       {
         "datum": "2026-12-03",
         "asset": "US Dollar Index (DXY)",
         "status": "bestätigt",
-        "warum": "Der DXY stieg weiter, was die These der Kapitalflucht in sichere Häfen bestätigt."
+        "warum": "Die anhaltende geopolitische Unsicherheit stützt den US-Dollar als sicheren Hafen."
       },
       {
         "datum": "2026-12-03",
         "asset": "Weizen",
         "status": "geschwächt",
-        "warum": "Der Weizenpreis fiel leicht, entgegen der Erwartung von steigenden Lieferkettenrisiken. Die geopolitischen Spannungen haben sich noch nicht direkt auf Weizen ausgewirkt."
+        "warum": "Obwohl geopolitische Spannungen bestehen, scheint der Weizenpreis nicht stark auf diese zu reagieren und liegt unter dem Einstieg. Die Lieferkettenrisiken sind möglicherweise noch nicht akut genug eingepreist."
       },
       {
         "datum": "2026-12-02",
         "asset": "US Dollar Index (DXY)",
         "status": "bestätigt",
-        "warum": "Der DXY stieg weiter, was die These der Kapitalflucht in sichere Häfen bestätigt."
+        "warum": "Die steigende geopolitische Unsicherheit treibt den US-Dollar wie erwartet."
       },
       {
         "datum": "2026-12-02",
         "asset": "Erdgas",
-        "status": "geschwächt",
-        "warum": "Der Erdgaspreis fiel leicht, was die These der steigenden Nachfrage kurzfristig nicht bestätigt hat. Die Unsicherheit ist aber weiterhin hoch."
-      },
-      {
-        "datum": "2026-11-30",
-        "asset": "Erdgas",
-        "status": "geschwächt",
-        "warum": "Der Erdgaspreis ist leicht gefallen, was die These der steigenden Nachfrage kurzfristig nicht bestätigt hat. Die Unsicherheit ist aber weiterhin hoch."
-      },
-      {
-        "datum": "2026-11-29",
-        "asset": "US Dollar Index (DXY)",
         "status": "bestätigt",
-        "warum": "Der DXY stieg weiter, was die These der Kapitalflucht in sichere Häfen bestätigt."
+        "warum": "Die Energieunsicherheit und die saisonale Nachfrage unterstützen den Erdgaspreis."
       }
     ],
-    "narrativ": "Die globale Unsicherheit aufgrund geopolitischer Spannungen ist das dominierende Thema.",
-    "realitaet": "Investoren suchen Sicherheit im US-Dollar, während risikoreichere Anlagen leiden.",
-    "macht": "Die USA und der Dollar profitieren kurzfristig von der globalen Instabilität.",
-    "geopolitik": "Neue Konfliktherde (Iran, Pakistan) verschärfen die Lage und führen zu erhöhter Volatilität.",
-    "liquiditaet": "Die Liquidität fließt aus spekulativen Assets in sichere Häfen.",
-    "kette": "Geopolitische Spannungen → Risikoaversion steigt → Kapital fließt in USD → DXY steigt → EUR/USD fällt",
-    "timing": "Neue eskalierende Nachrichten sind der Auslöser für die aktuelle Marktbewegung.",
-    "saisonalitaet": "Der beginnende Winter erhöht die Nachfrage nach Erdgas.",
-    "masseFehler": "Die hohe Angst im Markt (Fear & Greed Index 9/100) deutet auf eine Überreaktion hin, die zu Fehlentscheidungen führen kann.",
-    "widerspruch": "Die positiven Meldungen über Wirtschaftswachstum (Finma) stehen im Kontrast zur extremen Angst im Markt.",
+    "narrativ": "Die Welt scheint von Angst und Unsicherheit getrieben zu sein, was sich in extrem niedrigen Werten im Fear & Greed Index widerspiegelt.",
+    "realitaet": "Die Märkte reagieren auf eine Mischung aus realen geopolitischen Risiken (Naher Osten) und neuen technologischen Herausforderungen (KI).",
+    "macht": "Die USA und ihre Rolle als sicherer Hafen (Dollar) gewinnen an Bedeutung, während die Rüstungsindustrie durch erhöhte Spannungen potenziell profitiert.",
+    "geopolitik": "Die Spannungen im Nahen Osten und die Warnungen vor KI-Risiken dominieren die Nachrichten und beeinflussen die Marktstimmung.",
+    "liquiditaet": "Die Flucht in den US-Dollar deutet auf eine Verknappung der Liquidität in risikoreicheren Anlageklassen hin.",
+    "kette": "Geopolitische Spannungen → Erhöhte Risikoaversion → Kapitalflucht in sichere Häfen (USD steigt) → Belastung für risikoreiche Anlagen (Aktien, Krypto).",
+    "timing": "Die sich verschärfende geopolitische Lage und der nahende Winter sind entscheidende Zeitfaktoren.",
+    "saisonalitaet": "Der nahende Winter erhöht die Nachfrage nach Energierohstoffen wie Erdgas.",
+    "masseFehler": "Die extreme Angst (Fear & Greed 8/100) deutet darauf hin, dass viele Marktteilnehmer panisch verkaufen, was Chancen für geduldige Investoren eröffnen kann.",
+    "widerspruch": "Kein",
     "markt": {
-      "DXY": "Stark (LONG)",
-      "EUR/USD": "Schwach (SHORT)",
-      "Erdgas": "Seitwärts/Leicht steigend (Neutral/LONG)",
-      "Bitcoin": "Schwach (REDUZIEREN)",
-      "Gold": "Seitwärts/Leicht steigend (Neutral)",
-      "Öl": "Volatil, kurzfristig steigend (MEIDEN)"
+      "DXY": "LONG",
+      "Erdgas": "LONG",
+      "Bitcoin": "REDUZIEREN",
+      "Ethereum": "REDUZIEREN",
+      "S&P 500": "MEIDEN",
+      "Nasdaq": "MEIDEN",
+      "DAX": "MEIDEN",
+      "Öl": "Neutral (abwarten)",
+      "Gold": "Neutral (abwarten)",
+      "Silber": "Neutral (abwarten)",
+      "Weizen": "Neutral (abwarten)",
+      "EUR/USD": "SHORT"
     },
-    "positionierung": "Investoren reduzieren Risiken und suchen Sicherheit im Dollar.",
-    "reflexivitaet": "Die Angst im Markt verstärkt die Verkäufe, was wiederum die Angst schürt.",
-    "metaZyklus": "Der Markt befindet sich in einer Phase der Risikoaversion, die durch geopolitische Ereignisse verstärkt wird.",
-    "psychologie": "PANIK: Die extreme Angst (Fear & Greed 9/100) deutet auf Panikverkäufe hin.",
-    "opportunity": "Ein Long-Trade im US-Dollar-Index (DXY) aufgrund anhaltender geopolitischer Spannungen.",
+    "positionierung": "Kapitalflucht in den US-Dollar, Vorsicht bei risikoreichen Anlagen.",
+    "reflexivitaet": "Die Angst der Marktteilnehmer verstärkt die Verkäufe, was wiederum die Angst schürt.",
+    "metaZyklus": "Unsicherheit und geopolitische Risiken überlagern derzeit andere Marktzyklen.",
+    "psychologie": "PANIK",
+    "opportunity": "Der US-Dollar-Index (DXY) bietet eine klare Chance, von der aktuellen globalen Unsicherheit zu profitieren.",
     "halalAsset": "US Dollar Index (DXY)",
     "halalStatus": "halal",
-    "halalBegruendung": "Der DXY ist ein Währungsindex und keine direkte Investition in Zinspapiere. Er spiegelt die relative Stärke des USD wider.",
+    "halalBegruendung": "Der US-Dollar-Index selbst ist ein Währungskorb und keine Zinsanlage. Eine Investition in den DXY ist daher als halal einzustufen, da sie keine verbotenen Elemente wie Riba (Zins) oder Glücksspiel beinhaltet.",
     "entscheidung": "JA",
     "richtung": "LONG",
-    "einstieg": 104.9,
-    "stopLoss": 104.5,
-    "ziel": 106.5,
-    "zeitraum": "2-4 Wochen",
-    "exitStrategie": "Stop-Loss bei 104.50 oder Ziel bei 106.50 erreichen. Alternativ bei deutlicher Entspannung der geopolitischen Lage.",
-    "waehrungsrisiko": "Kein direktes Währungsrisiko, da der DXY den USD gegenüber anderen Währungen misst. Für Anleger im Euroraum bedeutet ein steigender DXY eine Abwertung des Euro.",
-    "lernpunkt": "Geopolitische Ereignisse haben oft direkte und weitreichende Auswirkungen auf die Finanzmärkte. Sie können Kapitalströme umlenken und die Nachfrage nach sicheren Häfen wie dem US-Dollar erhöhen, was sich auf viele andere Anlageklassen auswirkt.",
-    "tagesfrage": "Wie stark wird die aktuelle geopolitische Unsicherheit die Märkte in den kommenden Wochen beeinflussen und gibt es Anzeichen für eine Deeskalation?",
+    "einstieg": "104.90",
+    "stopLoss": "104.50",
+    "ziel": "106.50",
+    "zeitraum": "4-8 Wochen",
+    "exitStrategie": "Zielerreichung, Stop-Loss-Hit oder deutliche Entspannung der geopolitischen Lage.",
+    "waehrungsrisiko": "Kein direktes Währungsrisiko bei Investition in den DXY, da dieser die relative Stärke des USD abbildet. Bei Investition in Euro-basierte Produkte, die den DXY nachbilden, könnte ein Währungsrisiko bestehen.",
+    "lernpunkt": "Die psychologische Komponente an den Märkten ist enorm wichtig. Extrem niedrige Werte im Fear & Greed Index (wie 8/100) signalisieren oft eine Überverkauftheit und können auf zukünftige Erholungen hindeuten, wenn die externen Risiken nachlassen. Geduld und Disziplin sind hier entscheidend.",
+    "tagesfrage": "Wie stark werden die KI-Risiken die Tech-Aktien kurz- und langfristig beeinflussen, und wie reagieren die Märkte auf die neuen Warnungen der Finma?",
     "_modell": "gemini-2.5-flash-lite",
     "asymmetrie": {
       "verlust": 0.38,
@@ -511,107 +505,39 @@
     }
   },
   "prices": {
-    "ZW=F": {
-      "label": "Weizen",
-      "price": 557.5,
-      "change": -0.71,
-      "ch5": -1.59,
-      "ch20": -6.97,
-      "hoch3m": 736,
-      "tief3m": 557.5,
-      "abstandHoch": -24.25,
-      "abstandTief": 0,
-      "vola": 22.94,
-      "atrPct": 2.13,
-      "rsi": 29,
+    "CL=F": {
+      "label": "Öl",
+      "price": 83.1500015258789,
+      "change": -1.43,
+      "ch5": 0.08,
+      "ch20": -8.14,
+      "hoch3m": 110.4800033569336,
+      "tief3m": 79.06999969482422,
+      "abstandHoch": -24.74,
+      "abstandTief": 5.16,
+      "vola": 38.69,
+      "atrPct": 4.07,
+      "rsi": 39,
       "ueberSma20": false,
-      "ueberSma50": false,
-      "stand": "2026-12-04"
-    },
-    "NG=F": {
-      "label": "Erdgas",
-      "price": 3.5840001106262207,
-      "change": -2.05,
-      "ch5": 2.66,
-      "ch20": 21.62,
-      "hoch3m": 3.7260000705718994,
-      "tief3m": 2.496999979019165,
-      "abstandHoch": -3.81,
-      "abstandTief": 43.53,
-      "vola": 62.08,
-      "atrPct": 6.4,
-      "rsi": 60,
-      "ueberSma20": true,
-      "ueberSma50": true,
-      "stand": "2026-12-04"
-    },
-    "GC=F": {
-      "label": "Gold",
-      "price": 3783.300048828125,
-      "change": 0.33,
-      "ch5": 3.95,
-      "ch20": -8.03,
-      "hoch3m": 4488.7998046875,
-      "tief3m": 3425.199951171875,
-      "abstandHoch": -15.72,
-      "abstandTief": 10.45,
-      "vola": 33.91,
-      "atrPct": 3.42,
-      "rsi": 45,
-      "ueberSma20": true,
       "ueberSma50": false,
       "stand": "2026-12-04"
     },
     "BTC-USD": {
       "label": "Bitcoin",
-      "price": 42153.53125,
-      "change": -7.07,
-      "ch5": -29.2,
-      "ch20": -35.45,
+      "price": 45934.25,
+      "change": 6.78,
+      "ch5": -22.96,
+      "ch20": -29.17,
       "hoch3m": 86971.78125,
-      "tief3m": 41185.41015625,
-      "abstandHoch": -51.53,
-      "abstandTief": 2.35,
-      "vola": 69.61,
-      "atrPct": 8.99,
-      "rsi": 11,
+      "tief3m": 40863.9296875,
+      "abstandHoch": -47.18,
+      "abstandTief": 12.41,
+      "vola": 74.5,
+      "atrPct": 8.57,
+      "rsi": 18,
       "ueberSma20": false,
       "ueberSma50": false,
-      "stand": "2026-12-05"
-    },
-    "EURUSD=X": {
-      "label": "EUR/USD",
-      "price": 1.0813149213790894,
-      "change": -0.29,
-      "ch5": -1.45,
-      "ch20": -3.7,
-      "hoch3m": 1.1653653383255005,
-      "tief3m": 1.0791561603546143,
-      "abstandHoch": -7.21,
-      "abstandTief": 0.2,
-      "vola": 5.55,
-      "atrPct": 0.6,
-      "rsi": 19,
-      "ueberSma20": false,
-      "ueberSma50": false,
-      "stand": "2026-12-04"
-    },
-    "^GSPC": {
-      "label": "S&P 500",
-      "price": 7297.06982421875,
-      "change": -1.47,
-      "ch5": -0.01,
-      "ch20": -0.77,
-      "hoch3m": 7844.52001953125,
-      "tief3m": 6882.66015625,
-      "abstandHoch": -6.98,
-      "abstandTief": 6.02,
-      "vola": 27.8,
-      "atrPct": 2.13,
-      "rsi": 40,
-      "ueberSma20": false,
-      "ueberSma50": false,
-      "stand": "2026-12-04"
+      "stand": "2026-12-06"
     },
     "^GDAXI": {
       "label": "DAX",
@@ -628,23 +554,6 @@
       "rsi": 42,
       "ueberSma20": true,
       "ueberSma50": true,
-      "stand": "2026-12-04"
-    },
-    "SI=F": {
-      "label": "Silber",
-      "price": 45.68299865722656,
-      "change": -0.53,
-      "ch5": 5.83,
-      "ch20": -12.54,
-      "hoch3m": 68.1050033569336,
-      "tief3m": 40.051998138427734,
-      "abstandHoch": -32.92,
-      "abstandTief": 14.06,
-      "vola": 60.23,
-      "atrPct": 4.87,
-      "rsi": 42,
-      "ueberSma20": false,
-      "ueberSma50": false,
       "stand": "2026-12-04"
     },
     "^TNX": {
@@ -664,19 +573,138 @@
       "ueberSma50": false,
       "stand": "2026-12-04"
     },
-    "CL=F": {
-      "label": "Öl",
-      "price": 83.1500015258789,
-      "change": -1.43,
-      "ch5": 0.08,
-      "ch20": -8.14,
-      "hoch3m": 110.4800033569336,
-      "tief3m": 79.06999969482422,
-      "abstandHoch": -24.74,
-      "abstandTief": 5.16,
-      "vola": 38.69,
-      "atrPct": 4.07,
-      "rsi": 39,
+    "SI=F": {
+      "label": "Silber",
+      "price": 46.12300109863281,
+      "change": 0.43,
+      "ch5": 6.85,
+      "ch20": -11.7,
+      "hoch3m": 68.1050033569336,
+      "tief3m": 40.051998138427734,
+      "abstandHoch": -32.28,
+      "abstandTief": 15.16,
+      "vola": 60.35,
+      "atrPct": 4.86,
+      "rsi": 43,
+      "ueberSma20": true,
+      "ueberSma50": false,
+      "stand": "2026-12-04"
+    },
+    "GC=F": {
+      "label": "Gold",
+      "price": 3783.300048828125,
+      "change": 0.33,
+      "ch5": 3.95,
+      "ch20": -8.03,
+      "hoch3m": 4488.7998046875,
+      "tief3m": 3425.199951171875,
+      "abstandHoch": -15.72,
+      "abstandTief": 10.45,
+      "vola": 33.91,
+      "atrPct": 3.42,
+      "rsi": 45,
+      "ueberSma20": true,
+      "ueberSma50": false,
+      "stand": "2026-12-04"
+    },
+    "EURUSD=X": {
+      "label": "EUR/USD",
+      "price": 1.0813149213790894,
+      "change": -0.29,
+      "ch5": -1.45,
+      "ch20": -3.7,
+      "hoch3m": 1.1653653383255005,
+      "tief3m": 1.0791561603546143,
+      "abstandHoch": -7.21,
+      "abstandTief": 0.2,
+      "vola": 5.55,
+      "atrPct": 0.6,
+      "rsi": 19,
+      "ueberSma20": false,
+      "ueberSma50": false,
+      "stand": "2026-12-04"
+    },
+    "DX-Y.NYB": {
+      "label": "DXY",
+      "price": 104.9000015258789,
+      "change": -0.13,
+      "ch5": 0.86,
+      "ch20": 3.3,
+      "hoch3m": 105.30999755859375,
+      "tief3m": 98.5999984741211,
+      "abstandHoch": -0.39,
+      "abstandTief": 6.39,
+      "vola": 5.6,
+      "atrPct": 0.49,
+      "rsi": 72,
+      "ueberSma20": true,
+      "ueberSma50": true,
+      "stand": "2026-12-04"
+    },
+    "ZW=F": {
+      "label": "Weizen",
+      "price": 584.5,
+      "change": 4.1,
+      "ch5": 3.18,
+      "ch20": -2.46,
+      "hoch3m": 736,
+      "tief3m": 558,
+      "abstandHoch": -20.58,
+      "abstandTief": 4.75,
+      "vola": 27.63,
+      "atrPct": 2.38,
+      "rsi": 46,
+      "ueberSma20": true,
+      "ueberSma50": false,
+      "stand": "2026-12-04"
+    },
+    "ETH-USD": {
+      "label": "Ethereum",
+      "price": 1419.6099853515625,
+      "change": 6.91,
+      "ch5": -14.57,
+      "ch20": -21.97,
+      "hoch3m": 2736.78515625,
+      "tief3m": 1245.5218505859375,
+      "abstandHoch": -48.13,
+      "abstandTief": 13.98,
+      "vola": 66.33,
+      "atrPct": 7.87,
+      "rsi": 22,
+      "ueberSma20": false,
+      "ueberSma50": false,
+      "stand": "2026-12-06"
+    },
+    "^GSPC": {
+      "label": "S&P 500",
+      "price": 7297.06982421875,
+      "change": -1.47,
+      "ch5": -0.01,
+      "ch20": -0.77,
+      "hoch3m": 7844.52001953125,
+      "tief3m": 6882.66015625,
+      "abstandHoch": -6.98,
+      "abstandTief": 6.02,
+      "vola": 27.8,
+      "atrPct": 2.13,
+      "rsi": 40,
+      "ueberSma20": false,
+      "ueberSma50": false,
+      "stand": "2026-12-04"
+    },
+    "HG=F": {
+      "label": "Kupfer",
+      "price": 5.6554999351501465,
+      "change": 0.67,
+      "ch5": 2.51,
+      "ch20": -9.5,
+      "hoch3m": 6.829999923706055,
+      "tief3m": 5.304999828338623,
+      "abstandHoch": -17.2,
+      "abstandTief": 6.61,
+      "vola": 35.17,
+      "atrPct": 2.76,
+      "rsi": 36,
       "ueberSma20": false,
       "ueberSma50": false,
       "stand": "2026-12-04"
@@ -698,70 +726,36 @@
       "ueberSma50": false,
       "stand": "2026-12-04"
     },
-    "ETH-USD": {
-      "label": "Ethereum",
-      "price": 1288.1099853515625,
-      "change": -8.8,
-      "ch5": -22.55,
-      "ch20": -29.82,
-      "hoch3m": 2738.256591796875,
-      "tief3m": 1262.8961181640625,
-      "abstandHoch": -52.96,
-      "abstandTief": 2,
-      "vola": 63.37,
-      "atrPct": 8.35,
-      "rsi": 13,
-      "ueberSma20": false,
-      "ueberSma50": false,
-      "stand": "2026-12-05"
-    },
-    "DX-Y.NYB": {
-      "label": "DXY",
-      "price": 104.9000015258789,
-      "change": -0.13,
-      "ch5": 0.86,
-      "ch20": 3.3,
-      "hoch3m": 105.30999755859375,
-      "tief3m": 98.5999984741211,
-      "abstandHoch": -0.39,
-      "abstandTief": 6.39,
-      "vola": 5.6,
-      "atrPct": 0.49,
-      "rsi": 72,
+    "NG=F": {
+      "label": "Erdgas",
+      "price": 3.5840001106262207,
+      "change": -2.05,
+      "ch5": 2.66,
+      "ch20": 21.62,
+      "hoch3m": 3.7260000705718994,
+      "tief3m": 2.496999979019165,
+      "abstandHoch": -3.81,
+      "abstandTief": 43.53,
+      "vola": 62.08,
+      "atrPct": 6.4,
+      "rsi": 60,
       "ueberSma20": true,
       "ueberSma50": true,
-      "stand": "2026-12-04"
-    },
-    "HG=F": {
-      "label": "Kupfer",
-      "price": 5.578000068664551,
-      "change": -0.71,
-      "ch5": 1.11,
-      "ch20": -10.74,
-      "hoch3m": 6.829999923706055,
-      "tief3m": 5.304999828338623,
-      "abstandHoch": -18.33,
-      "abstandTief": 5.15,
-      "vola": 34.9,
-      "atrPct": 2.78,
-      "rsi": 33,
-      "ueberSma20": false,
-      "ueberSma50": false,
       "stand": "2026-12-04"
     }
   },
   "fearGreed": [
-    11,
     19,
     12,
     12,
     13,
     6,
-    9
+    9,
+    8
   ],
   "simulation": {
-    "buy": 56,
+    "buy": 70,
     "hold": 0,
-    "sell": 44
+    "sell": 30
   }
 }

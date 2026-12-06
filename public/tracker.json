@@ -1,14 +1,14 @@
 {
-  "stand": "2026-12-05T14:01:05.432Z",
+  "stand": "2026-12-06T14:12:12.026Z",
   "budget": 50,
   "zusammenfassung": {
-    "gesamt": 105,
+    "gesamt": 107,
     "geschlossen": 60,
     "ziel": 10,
     "stop": 50,
     "abgelaufen": 0,
     "nichtAusgeloest": 18,
-    "laufend": 27,
+    "laufend": 29,
     "trefferquote": 16.67,
     "summeEur": -184.33,
     "schnittEur": -3.07,
@@ -28,6 +28,38 @@
     }
   },
   "prognosen": [
+    {
+      "id": "2026-12-06#1",
+      "datum": "2026-12-06",
+      "asset": "US Dollar Index",
+      "basiswert": "DXY",
+      "symbol": "DX-Y.NYB",
+      "ueberzeugung": "hoch",
+      "einstieg": 104.9,
+      "stop": 104.5,
+      "ziel": 106.5,
+      "gewinnEur": -1.24,
+      "verlustEur": 2.19,
+      "kette": "Anhaltende geopolitische Spannungen und globale Unsicherheit → Kapitalflucht in sichere Häfen → Nachfrage nach USD steigt → DXY steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
+    {
+      "id": "2026-12-06#2",
+      "datum": "2026-12-06",
+      "asset": "Erdgas",
+      "basiswert": "Erdgas",
+      "symbol": "NG=F",
+      "ueberzeugung": "mittel",
+      "einstieg": 3.58,
+      "stop": 3.25,
+      "ziel": 4,
+      "gewinnEur": 3.87,
+      "verlustEur": 6.61,
+      "kette": "Anhaltende Energieunsicherheit im Nahen Osten + drohender Winter → Erhöhte Nachfrage und Sorgen um die Versorgung → Erdgaspreis steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
     {
       "id": "2026-12-05#1",
       "datum": "2026-12-05",
@@ -123,8 +155,10 @@
       "gewinnEur": 2.24,
       "verlustEur": 3.69,
       "kette": "Geopolitische Spannungen (Ukraine, Naher Osten) ↑ → Lieferkettenrisiken ↑ + Unsicherheit bei Agrarrohstoffen ↑ → Weizenpreis ↑",
-      "status": "offen",
-      "info": "Einstieg noch nicht ausgelöst."
+      "status": "laeuft",
+      "seit": "2026-12-04",
+      "tage": 1,
+      "ergebnisEur": -2.47
     },
     {
       "id": "2026-12-02#1",
@@ -1184,7 +1218,7 @@
       "status": "laeuft",
       "seit": "2026-11-09",
       "tage": 19,
-      "ergebnisEur": -4.75
+      "ergebnisEur": -2.47
     },
     {
       "id": "2026-11-05#1",
