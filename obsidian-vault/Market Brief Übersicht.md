@@ -2,6 +2,7 @@
 
 | Tag | Entscheidung | Top-Idee | Thema |
 |---|---|---|---|
+| [[2026-12-07]] | JA | US Dollar Index (DXY) | Die globale Wirtschaft wird von geopolitischen Spannungen und einer allgemeinen Risikosche |
 | [[2026-12-06]] | JA | US Dollar Index | Die Märkte zeigen sich von extremer Angst geprägt (Fear & Greed 8/100), was zu breiten Ver |
 | [[2026-12-05]] | JA | US Dollar Index | Die Märkte sind von extremer Angst geprägt (Fear & Greed 9/100), was zu breiten Verkäufen  |
 | [[2026-12-04]] | JA | US Dollar Index (DXY) | Die Märkte zeigen sich weiterhin nervös, mit einem starken US-Dollar als sicherem Hafen in |
