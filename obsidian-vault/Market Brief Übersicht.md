@@ -2,6 +2,7 @@
 
 | Tag | Entscheidung | Top-Idee | Thema |
 |---|---|---|---|
+| [[2026-12-11]] | JA | Erdgas | Die Märkte sind weiterhin von Angst geprägt (Fear & Greed 5/100), was zu Kapitalflucht in  |
 | [[2026-12-10]] | JA | US Dollar Index | Die Märkte zeigen sich heute nervös, beeinflusst durch die erneute Zinserhöhung der Fed un |
 | [[2026-12-09]] | JA | US Dollar Index | Die Märkte sind von starker Angst geprägt (Fear & Greed 5/100), was zu breiten Verkäufen f |
 | [[2026-12-08]] | JA | US Dollar Index | Die Märkte sind von starker Angst geprägt, was zu einer Flucht in den US-Dollar als sicher |
