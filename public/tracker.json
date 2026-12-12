@@ -1,14 +1,14 @@
 {
-  "stand": "2026-12-11T21:43:30.647Z",
+  "stand": "2026-12-12T20:26:25.788Z",
   "budget": 50,
   "zusammenfassung": {
-    "gesamt": 119,
+    "gesamt": 121,
     "geschlossen": 86,
     "ziel": 29,
     "stop": 57,
     "abgelaufen": 0,
     "nichtAusgeloest": 19,
-    "laufend": 14,
+    "laufend": 16,
     "trefferquote": 33.72,
     "summeEur": -155.62,
     "schnittEur": -1.81,
@@ -28,6 +28,38 @@
     }
   },
   "prognosen": [
+    {
+      "id": "2026-12-12#1",
+      "datum": "2026-12-12",
+      "asset": "US Dollar Index",
+      "basiswert": "DXY",
+      "symbol": "DX-Y.NYB",
+      "ueberzeugung": "hoch",
+      "einstieg": 105.6,
+      "stop": 105.2,
+      "ziel": 106.8,
+      "gewinnEur": -1.43,
+      "verlustEur": 2.19,
+      "kette": "Anhaltende geopolitische Krisen (Naher Osten, Russland/Ukraine) → Erhöhte globale Unsicherheit → Kapitalflucht in sichere Häfen → Steigende Nachfrage nach USD → DXY steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
+    {
+      "id": "2026-12-12#2",
+      "datum": "2026-12-12",
+      "asset": "Erdgas",
+      "basiswert": "Erdgas",
+      "symbol": "NG=F",
+      "ueberzeugung": "mittel",
+      "einstieg": 4.05,
+      "stop": 3.8,
+      "ziel": 4.5,
+      "gewinnEur": 3.56,
+      "verlustEur": 5.09,
+      "kette": "Kälteprognosen für Europa/Nordamerika → Saisonale Nachfrage steigt → Potenzielle Engpässe bei der Versorgung (trotz voller Speicher) → Erdgaspreis steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
     {
       "id": "2026-12-11#1",
       "datum": "2026-12-11",
@@ -107,8 +139,10 @@
       "gewinnEur": 5.29,
       "verlustEur": 5.13,
       "kette": "Fed erhöht Zinsen (negativ für Risiko-Assets) → Risikoaversion steigt → Kapital fließt aus riskanteren Anlagen wie Krypto → Bitcoin fällt kurzfristig. Langfristig: Erwartung weiterer ETF-Zulassungen und Halving-Effekt → Nachfrage steigt → Bitcoin steigt.",
-      "status": "offen",
-      "info": "Einstieg noch nicht ausgelöst."
+      "status": "laeuft",
+      "seit": "2026-12-12",
+      "tage": 1,
+      "ergebnisEur": -2.2
     },
     {
       "id": "2026-12-09#1",
@@ -126,7 +160,7 @@
       "status": "laeuft",
       "seit": "2026-12-10",
       "tage": 2,
-      "ergebnisEur": -1.63
+      "ergebnisEur": -1.61
     },
     {
       "id": "2026-12-09#2",
@@ -162,7 +196,7 @@
       "status": "laeuft",
       "seit": "2026-12-09",
       "tage": 3,
-      "ergebnisEur": -1.63
+      "ergebnisEur": -1.61
     },
     {
       "id": "2026-12-08#2",
@@ -198,7 +232,7 @@
       "status": "laeuft",
       "seit": "2026-12-08",
       "tage": 4,
-      "ergebnisEur": -1.63
+      "ergebnisEur": -1.61
     },
     {
       "id": "2026-12-07#2",
@@ -340,7 +374,7 @@
       "status": "laeuft",
       "seit": "2026-12-08",
       "tage": 4,
-      "ergebnisEur": 2.79
+      "ergebnisEur": 2.4
     },
     {
       "id": "2026-12-03#1",
@@ -392,7 +426,7 @@
       "status": "laeuft",
       "seit": "2026-12-04",
       "tage": 6,
-      "ergebnisEur": -1.63
+      "ergebnisEur": -1.61
     },
     {
       "id": "2026-12-02#2",
@@ -482,7 +516,7 @@
       "status": "laeuft",
       "seit": "2026-12-01",
       "tage": 9,
-      "ergebnisEur": 4.34
+      "ergebnisEur": 3.93
     },
     {
       "id": "2026-11-28#1",
@@ -518,7 +552,7 @@
       "status": "laeuft",
       "seit": "2026-12-01",
       "tage": 9,
-      "ergebnisEur": 4.34
+      "ergebnisEur": 3.93
     },
     {
       "id": "2026-11-27#1",
