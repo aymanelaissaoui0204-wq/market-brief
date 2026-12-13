@@ -1,14 +1,14 @@
 {
-  "stand": "2026-12-12T20:26:25.788Z",
+  "stand": "2026-12-13T19:44:02.765Z",
   "budget": 50,
   "zusammenfassung": {
-    "gesamt": 121,
+    "gesamt": 124,
     "geschlossen": 86,
     "ziel": 29,
     "stop": 57,
     "abgelaufen": 0,
     "nichtAusgeloest": 19,
-    "laufend": 16,
+    "laufend": 19,
     "trefferquote": 33.72,
     "summeEur": -155.62,
     "schnittEur": -1.81,
@@ -28,6 +28,54 @@
     }
   },
   "prognosen": [
+    {
+      "id": "2026-12-13#1",
+      "datum": "2026-12-13",
+      "asset": "US Dollar Index (DXY)",
+      "basiswert": "DXY",
+      "symbol": "DX-Y.NYB",
+      "ueberzeugung": "hoch",
+      "einstieg": 105.5,
+      "stop": 105.2,
+      "ziel": 106.8,
+      "gewinnEur": -1.38,
+      "verlustEur": 2.14,
+      "kette": "Geopolitische Spannungen (Naher Osten, Osteuropa) → Erhöhte globale Unsicherheit → Kapitalflucht in sichere Häfen (USD) → Nachfrage nach USD steigt → DXY steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
+    {
+      "id": "2026-12-13#2",
+      "datum": "2026-12-13",
+      "asset": "Gold",
+      "basiswert": "Gold",
+      "symbol": "GC=F",
+      "ueberzeugung": "mittel",
+      "einstieg": 3750,
+      "stop": 3710,
+      "ziel": 3850,
+      "gewinnEur": -0.67,
+      "verlustEur": 2.53,
+      "kette": "Geopolitische Spannungen → Erhöhte Unsicherheit/Angst → Nachfrage nach Gold als sicherem Hafen steigt → Goldpreis steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
+    {
+      "id": "2026-12-13#3",
+      "datum": "2026-12-13",
+      "asset": "Erdgas",
+      "basiswert": "Erdgas",
+      "symbol": "NG=F",
+      "ueberzeugung": "mittel",
+      "einstieg": 4.05,
+      "stop": 3.8,
+      "ziel": 4.5,
+      "gewinnEur": 3.56,
+      "verlustEur": 5.09,
+      "kette": "Kälteprognosen (Saisonalität) + Potenzielle Lieferengpässe (Geopolitik/Iran) → Saisonale Nachfrage steigt + Angebot verknappt sich → Erdgaspreis steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
     {
       "id": "2026-12-12#1",
       "datum": "2026-12-12",
@@ -141,8 +189,8 @@
       "kette": "Fed erhöht Zinsen (negativ für Risiko-Assets) → Risikoaversion steigt → Kapital fließt aus riskanteren Anlagen wie Krypto → Bitcoin fällt kurzfristig. Langfristig: Erwartung weiterer ETF-Zulassungen und Halving-Effekt → Nachfrage steigt → Bitcoin steigt.",
       "status": "laeuft",
       "seit": "2026-12-12",
-      "tage": 1,
-      "ergebnisEur": -2.2
+      "tage": 2,
+      "ergebnisEur": -2.06
     },
     {
       "id": "2026-12-09#1",
