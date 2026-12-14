@@ -2,6 +2,7 @@
 
 | Tag | Entscheidung | Top-Idee | Thema |
 |---|---|---|---|
+| [[2026-12-14]] | JA | US Dollar Index | Die Märkte sind von Angst geprägt (Fear & Greed 6/100), getrieben von Zinsunsicherheit und |
 | [[2026-12-13]] | JA | US Dollar Index (DXY) | Die Märkte zeigen sich heute von Angst geprägt (Fear & Greed 7/100), was zu einer Flucht i |
 | [[2026-12-12]] | JA | US Dollar Index | Die globalen Märkte sind von Angst geprägt (Fear & Greed 7/100), was zu Kapitalflucht in d |
 | [[2026-12-11]] | JA | Erdgas | Die Märkte sind weiterhin von Angst geprägt (Fear & Greed 5/100), was zu Kapitalflucht in  |

@@ -1,20 +1,20 @@
 {
-  "stand": "2026-12-13T19:44:02.765Z",
+  "stand": "2026-12-14T22:01:05.340Z",
   "budget": 50,
   "zusammenfassung": {
-    "gesamt": 124,
-    "geschlossen": 86,
-    "ziel": 29,
-    "stop": 57,
+    "gesamt": 126,
+    "geschlossen": 88,
+    "ziel": 30,
+    "stop": 58,
     "abgelaufen": 0,
     "nichtAusgeloest": 19,
     "laufend": 19,
-    "trefferquote": 33.72,
-    "summeEur": -155.62,
+    "trefferquote": 34.09,
+    "summeEur": -159.62,
     "schnittEur": -1.81,
     "proStufe": {
       "mittel": {
-        "n": 49,
+        "n": 50,
         "ziel": 15
       },
       "niedrig": {
@@ -22,12 +22,44 @@
         "ziel": 3
       },
       "hoch": {
-        "n": 23,
-        "ziel": 11
+        "n": 24,
+        "ziel": 12
       }
     }
   },
   "prognosen": [
+    {
+      "id": "2026-12-14#1",
+      "datum": "2026-12-14",
+      "asset": "US Dollar Index",
+      "basiswert": "DXY",
+      "symbol": "DX-Y.NYB",
+      "ueberzeugung": "hoch",
+      "einstieg": 105.85,
+      "stop": 105.5,
+      "ziel": 107.5,
+      "gewinnEur": -1.22,
+      "verlustEur": 2.17,
+      "kette": "Geopolitische Krisen (Naher Osten, Osteuropa) → Globale Unsicherheit steigt → Kapitalflucht in sichere Häfen → Nachfrage nach USD steigt → DXY steigt. Zusätzlicher Rückenwind durch Zinsdifferenzial und Potenzial für schwächere globale Konjunktur.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
+    {
+      "id": "2026-12-14#2",
+      "datum": "2026-12-14",
+      "asset": "Erdgas",
+      "basiswert": "Erdgas",
+      "symbol": "NG=F",
+      "ueberzeugung": "mittel",
+      "einstieg": 3.95,
+      "stop": 3.75,
+      "ziel": 4.6,
+      "gewinnEur": 6.23,
+      "verlustEur": 4.53,
+      "kette": "Kälteprognosen (Saisonalität) + Potenzielle Lieferengpässe (Geopolitik/Iran) → Saisonale Nachfrage steigt + Angebot verknappt sich → Erdgaspreis steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
     {
       "id": "2026-12-13#1",
       "datum": "2026-12-13",
@@ -41,8 +73,10 @@
       "gewinnEur": -1.38,
       "verlustEur": 2.14,
       "kette": "Geopolitische Spannungen (Naher Osten, Osteuropa) → Erhöhte globale Unsicherheit → Kapitalflucht in sichere Häfen (USD) → Nachfrage nach USD steigt → DXY steigt.",
-      "status": "offen",
-      "info": "Noch kein Handelstag seit der Prognose."
+      "status": "laeuft",
+      "seit": "2026-12-14",
+      "tage": 1,
+      "ergebnisEur": -1.8
     },
     {
       "id": "2026-12-13#2",
@@ -57,8 +91,10 @@
       "gewinnEur": -0.67,
       "verlustEur": 2.53,
       "kette": "Geopolitische Spannungen → Erhöhte Unsicherheit/Angst → Nachfrage nach Gold als sicherem Hafen steigt → Goldpreis steigt.",
-      "status": "offen",
-      "info": "Noch kein Handelstag seit der Prognose."
+      "status": "stop",
+      "am": "2026-12-14",
+      "tage": 1,
+      "ergebnisEur": -2.53
     },
     {
       "id": "2026-12-13#3",
@@ -74,7 +110,7 @@
       "verlustEur": 5.09,
       "kette": "Kälteprognosen (Saisonalität) + Potenzielle Lieferengpässe (Geopolitik/Iran) → Saisonale Nachfrage steigt + Angebot verknappt sich → Erdgaspreis steigt.",
       "status": "offen",
-      "info": "Noch kein Handelstag seit der Prognose."
+      "info": "Einstieg noch nicht ausgelöst."
     },
     {
       "id": "2026-12-12#1",
@@ -89,8 +125,10 @@
       "gewinnEur": -1.43,
       "verlustEur": 2.19,
       "kette": "Anhaltende geopolitische Krisen (Naher Osten, Russland/Ukraine) → Erhöhte globale Unsicherheit → Kapitalflucht in sichere Häfen → Steigende Nachfrage nach USD → DXY steigt.",
-      "status": "offen",
-      "info": "Noch kein Handelstag seit der Prognose."
+      "status": "laeuft",
+      "seit": "2026-12-14",
+      "tage": 1,
+      "ergebnisEur": -1.85
     },
     {
       "id": "2026-12-12#2",
@@ -106,7 +144,7 @@
       "verlustEur": 5.09,
       "kette": "Kälteprognosen für Europa/Nordamerika → Saisonale Nachfrage steigt → Potenzielle Engpässe bei der Versorgung (trotz voller Speicher) → Erdgaspreis steigt.",
       "status": "offen",
-      "info": "Noch kein Handelstag seit der Prognose."
+      "info": "Einstieg noch nicht ausgelöst."
     },
     {
       "id": "2026-12-11#1",
@@ -122,7 +160,7 @@
       "verlustEur": 5.09,
       "kette": "Iranische Gasknappheit (Fakt) → Weniger Angebot auf dem Weltmarkt → Saisonale Nachfrage steigt (Winter) → Erdgaspreis steigt.",
       "status": "offen",
-      "info": "Noch kein Handelstag seit der Prognose."
+      "info": "Einstieg noch nicht ausgelöst."
     },
     {
       "id": "2026-12-11#2",
@@ -137,8 +175,10 @@
       "gewinnEur": -1.53,
       "verlustEur": 2.19,
       "kette": "Anhaltende geopolitische Spannungen (Naher Osten, Russland/Ukraine) → Globale Unsicherheit steigt → Kapitalflucht in sichere Häfen → Nachfrage nach USD steigt → DXY steigt.",
-      "status": "offen",
-      "info": "Noch kein Handelstag seit der Prognose."
+      "status": "laeuft",
+      "seit": "2026-12-14",
+      "tage": 1,
+      "ergebnisEur": -1.8
     },
     {
       "id": "2026-12-10#1",
@@ -189,8 +229,8 @@
       "kette": "Fed erhöht Zinsen (negativ für Risiko-Assets) → Risikoaversion steigt → Kapital fließt aus riskanteren Anlagen wie Krypto → Bitcoin fällt kurzfristig. Langfristig: Erwartung weiterer ETF-Zulassungen und Halving-Effekt → Nachfrage steigt → Bitcoin steigt.",
       "status": "laeuft",
       "seit": "2026-12-12",
-      "tage": 2,
-      "ergebnisEur": -2.06
+      "tage": 3,
+      "ergebnisEur": -3.74
     },
     {
       "id": "2026-12-09#1",
@@ -207,8 +247,8 @@
       "kette": "Geopolitische Spannungen (Naher Osten, Russland/Ukraine) → Globale Unsicherheit steigt → Kapitalflucht in sichere Häfen → Nachfrage nach USD steigt → DXY steigt.",
       "status": "laeuft",
       "seit": "2026-12-10",
-      "tage": 2,
-      "ergebnisEur": -1.61
+      "tage": 3,
+      "ergebnisEur": -1.42
     },
     {
       "id": "2026-12-09#2",
@@ -243,8 +283,8 @@
       "kette": "Geopolitische Spannungen im Nahen Osten & Russland/Ukraine → Globale Unsicherheit steigt → Kapitalflucht in sichere Häfen → Nachfrage nach USD steigt → DXY steigt.",
       "status": "laeuft",
       "seit": "2026-12-09",
-      "tage": 3,
-      "ergebnisEur": -1.61
+      "tage": 4,
+      "ergebnisEur": -1.42
     },
     {
       "id": "2026-12-08#2",
@@ -279,8 +319,8 @@
       "kette": "Geopolitische Spannungen (Naher Osten, Russland/Ukraine) → Globale Unsicherheit steigt → Kapitalflucht in sichere Häfen → Nachfrage nach USD steigt → DXY steigt.",
       "status": "laeuft",
       "seit": "2026-12-08",
-      "tage": 4,
-      "ergebnisEur": -1.61
+      "tage": 5,
+      "ergebnisEur": -1.42
     },
     {
       "id": "2026-12-07#2",
@@ -421,8 +461,8 @@
       "kette": "Potenzielle Energieknappheit (Naher Osten, Russland) + kalter Winter + saisonale Nachfrage ↑ → Erdgaspreis steigt.",
       "status": "laeuft",
       "seit": "2026-12-08",
-      "tage": 4,
-      "ergebnisEur": 2.4
+      "tage": 5,
+      "ergebnisEur": 1.44
     },
     {
       "id": "2026-12-03#1",
@@ -471,10 +511,10 @@
       "gewinnEur": -1.47,
       "verlustEur": 2.24,
       "kette": "Geopolitische Unsicherheit ↑ → Kapitalflucht in sichere H��fen (USD) ↑ → DXY steigt",
-      "status": "laeuft",
-      "seit": "2026-12-04",
-      "tage": 6,
-      "ergebnisEur": -1.61
+      "status": "ziel",
+      "am": "2026-12-14",
+      "tage": 7,
+      "ergebnisEur": -1.47
     },
     {
       "id": "2026-12-02#2",
@@ -563,8 +603,8 @@
       "kette": "Energieunsicherheit (Naher Osten, Russland) ↑ + drohender Winter ↑ → Nachfrage nach Erdgas ↑ → Erdgaspreis steigt",
       "status": "laeuft",
       "seit": "2026-12-01",
-      "tage": 9,
-      "ergebnisEur": 3.93
+      "tage": 10,
+      "ergebnisEur": 2.94
     },
     {
       "id": "2026-11-28#1",
@@ -599,8 +639,8 @@
       "kette": "Geopolitische Unsicherheit (Energieversorgung) ↑ + Drohender Winter ↑ + Lagerbestände ↓ → Nachfrage nach Erdgas ↑ → Erdgaspreis steigt",
       "status": "laeuft",
       "seit": "2026-12-01",
-      "tage": 9,
-      "ergebnisEur": 3.93
+      "tage": 10,
+      "ergebnisEur": 2.94
     },
     {
       "id": "2026-11-27#1",
@@ -939,8 +979,8 @@
       "kette": "Extreme Marktangst (Fear & Greed 12) → Überverkauf bei Aktien → Potenzieller Rebound bei Nachlassen der Panik",
       "status": "laeuft",
       "seit": "2026-11-23",
-      "tage": 14,
-      "ergebnisEur": -2.77
+      "tage": 15,
+      "ergebnisEur": -3.33
     },
     {
       "id": "2026-11-19#1",
