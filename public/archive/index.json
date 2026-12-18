@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-18",
+    "datum": "Freitag, 18. Dezember 2026",
+    "analyseOk": false,
+    "thema": "",
+    "entscheidung": null,
+    "top": null,
+    "fg": 10,
+    "news": 20,
+    "chancen": 0
+  },
+  {
     "date": "2026-12-17",
     "datum": "Donnerstag, 17. Dezember 2026",
     "analyseOk": true,

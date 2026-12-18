@@ -2,6 +2,7 @@
 
 | Tag | Entscheidung | Top-Idee | Thema |
 |---|---|---|---|
+| [[2026-12-18]] | KI ausgefallen | – |  |
 | [[2026-12-17]] | JA | US Dollar Index (DXY) | Die Märkte zeigen sich nervös, geprägt von geopolitischen Spannungen und zögerlichen Zentr |
 | [[2026-12-16]] | WARTEN | Samsung Electronics | Die Märkte sind von Unsicherheit geprägt (Fear & Greed Index 6/100), was die Anleger zu vo |
 | [[2026-12-14]] | JA | US Dollar Index | Die Märkte sind von Angst geprägt (Fear & Greed 6/100), getrieben von Zinsunsicherheit und |
