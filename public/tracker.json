@@ -1,17 +1,17 @@
 {
-  "stand": "2026-12-18T10:58:04.261Z",
+  "stand": "2026-12-19T10:28:51.484Z",
   "budget": 50,
   "zusammenfassung": {
-    "gesamt": 130,
-    "geschlossen": 97,
+    "gesamt": 132,
+    "geschlossen": 98,
     "ziel": 34,
-    "stop": 63,
+    "stop": 64,
     "abgelaufen": 0,
     "nichtAusgeloest": 20,
-    "laufend": 13,
-    "trefferquote": 35.05,
-    "summeEur": -185.63,
-    "schnittEur": -1.91,
+    "laufend": 14,
+    "trefferquote": 34.69,
+    "summeEur": -187.77,
+    "schnittEur": -1.92,
     "proStufe": {
       "mittel": {
         "n": 54,
@@ -22,12 +22,44 @@
         "ziel": 3
       },
       "hoch": {
-        "n": 28,
+        "n": 29,
         "ziel": 15
       }
     }
   },
   "prognosen": [
+    {
+      "id": "2026-12-19#1",
+      "datum": "2026-12-19",
+      "asset": "US-Dollar Index",
+      "basiswert": "DXY",
+      "symbol": "DX-Y.NYB",
+      "ueberzeugung": "hoch",
+      "einstieg": 106.3,
+      "stop": 105.9,
+      "ziel": 108,
+      "gewinnEur": -1.2,
+      "verlustEur": 2.19,
+      "kette": "Geopolitische Spannungen (Naher Osten, Osteuropa) → Globale Unsicherheit steigt → Kapitalflucht in sichere Häfen (USD) → Nachfrage nach USD steigt → DXY steigt. Zusätzlicher Rückenwind durch Zinsdifferenzial und Potenzial für schwächere globale Konjunktur.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
+    {
+      "id": "2026-12-19#2",
+      "datum": "2026-12-19",
+      "asset": "Gold",
+      "basiswert": "Gold",
+      "symbol": "GC=F",
+      "ueberzeugung": "mittel",
+      "einstieg": 3685,
+      "stop": 3650,
+      "ziel": 3750,
+      "gewinnEur": -1.12,
+      "verlustEur": 2.47,
+      "kette": "Geopolitische Unsicherheit → Flucht in sichere Häfen → Nachfrage nach Gold steigt → Goldpreis steigt. Gleichzeitig können schwache Konjunkturaussichten und die Möglichkeit von Zinssenkungen Gold weiter stützen.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
     {
       "id": "2026-12-17#1",
       "datum": "2026-12-17",
@@ -41,8 +73,10 @@
       "gewinnEur": -1.48,
       "verlustEur": 2.14,
       "kette": "Geopolitische Spannungen (Naher Osten, Osteuropa) → Erhöhte globale Unsicherheit → Kapitalflucht in sichere Häfen → Steigende Nachfrage nach USD → DXY steigt.",
-      "status": "offen",
-      "info": "Einstieg noch nicht ausgelöst."
+      "status": "stop",
+      "am": "2026-12-18",
+      "tage": 1,
+      "ergebnisEur": -2.14
     },
     {
       "id": "2026-12-17#2",
@@ -60,7 +94,7 @@
       "status": "laeuft",
       "seit": "2026-12-18",
       "tage": 1,
-      "ergebnisEur": -2.25
+      "ergebnisEur": -1.53
     },
     {
       "id": "2026-12-16#2",
@@ -114,7 +148,7 @@
       "status": "laeuft",
       "seit": "2026-12-15",
       "tage": 4,
-      "ergebnisEur": -1.89
+      "ergebnisEur": -1.79
     },
     {
       "id": "2026-12-14#2",
@@ -150,7 +184,7 @@
       "status": "laeuft",
       "seit": "2026-12-14",
       "tage": 5,
-      "ergebnisEur": -1.72
+      "ergebnisEur": -1.63
     },
     {
       "id": "2026-12-13#2",
@@ -202,7 +236,7 @@
       "status": "laeuft",
       "seit": "2026-12-14",
       "tage": 5,
-      "ergebnisEur": -1.77
+      "ergebnisEur": -1.67
     },
     {
       "id": "2026-12-12#2",
@@ -536,7 +570,7 @@
       "status": "laeuft",
       "seit": "2026-12-08",
       "tage": 9,
-      "ergebnisEur": -3.01
+      "ergebnisEur": -3.08
     },
     {
       "id": "2026-12-03#1",
@@ -678,7 +712,7 @@
       "status": "laeuft",
       "seit": "2026-12-01",
       "tage": 14,
-      "ergebnisEur": -1.63
+      "ergebnisEur": -1.7
     },
     {
       "id": "2026-11-28#1",
@@ -714,7 +748,7 @@
       "status": "laeuft",
       "seit": "2026-12-01",
       "tage": 14,
-      "ergebnisEur": -1.63
+      "ergebnisEur": -1.7
     },
     {
       "id": "2026-11-27#1",
