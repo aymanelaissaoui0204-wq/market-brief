@@ -2,6 +2,7 @@
 
 | Tag | Entscheidung | Top-Idee | Thema |
 |---|---|---|---|
+| [[2026-12-20]] | JA | US-Dollar Index (DXY) | Die Märkte sind von Angst geprägt, was zu einer Flucht in den US-Dollar führt, während geo |
 | [[2026-12-19]] | JA | US-Dollar Index | Die Märkte sind von Angst geprägt (Fear & Greed 12/100), was zu einer Flucht in den US-Dol |
 | [[2026-12-18]] | KI ausgefallen | – |  |
 | [[2026-12-17]] | JA | US Dollar Index (DXY) | Die Märkte zeigen sich nervös, geprägt von geopolitischen Spannungen und zögerlichen Zentr |

@@ -1,14 +1,14 @@
 {
-  "stand": "2026-12-19T10:28:51.484Z",
+  "stand": "2026-12-20T10:36:35.054Z",
   "budget": 50,
   "zusammenfassung": {
-    "gesamt": 132,
+    "gesamt": 134,
     "geschlossen": 98,
     "ziel": 34,
     "stop": 64,
     "abgelaufen": 0,
     "nichtAusgeloest": 20,
-    "laufend": 14,
+    "laufend": 16,
     "trefferquote": 34.69,
     "summeEur": -187.77,
     "schnittEur": -1.92,
@@ -28,6 +28,38 @@
     }
   },
   "prognosen": [
+    {
+      "id": "2026-12-20#1",
+      "datum": "2026-12-20",
+      "asset": "US-Dollar Index (DXY)",
+      "basiswert": "DXY",
+      "symbol": "DX-Y.NYB",
+      "ueberzeugung": "hoch",
+      "einstieg": 106.5,
+      "stop": 106.1,
+      "ziel": 108.5,
+      "gewinnEur": -1.06,
+      "verlustEur": 2.19,
+      "kette": "Geopolitische Unsicherheit (Naher Osten, Osteuropa) → Flucht in sichere Häfen → Nachfrage nach USD steigt → DXY steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
+    {
+      "id": "2026-12-20#2",
+      "datum": "2026-12-20",
+      "asset": "Öl (Brent Crude)",
+      "basiswert": "Öl",
+      "symbol": "CL=F",
+      "ueberzeugung": "mittel",
+      "einstieg": 81.5,
+      "stop": 79.5,
+      "ziel": 86,
+      "gewinnEur": 0.76,
+      "verlustEur": 3.23,
+      "kette": "Angriffe auf Öltanker/Infrastruktur im Nahen Osten → Sorge um Angebotsunterbrechungen → Ölpreis steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
     {
       "id": "2026-12-19#1",
       "datum": "2026-12-19",
@@ -94,7 +126,7 @@
       "status": "laeuft",
       "seit": "2026-12-18",
       "tage": 1,
-      "ergebnisEur": -1.53
+      "ergebnisEur": -1.88
     },
     {
       "id": "2026-12-16#2",
