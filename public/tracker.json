@@ -1,14 +1,14 @@
 {
-  "stand": "2026-12-23T12:00:01.507Z",
+  "stand": "2026-12-24T12:09:03.094Z",
   "budget": 50,
   "zusammenfassung": {
-    "gesamt": 141,
+    "gesamt": 143,
     "geschlossen": 103,
     "ziel": 35,
     "stop": 68,
     "abgelaufen": 0,
-    "nichtAusgeloest": 21,
-    "laufend": 17,
+    "nichtAusgeloest": 22,
+    "laufend": 18,
     "trefferquote": 33.98,
     "summeEur": -205.19,
     "schnittEur": -1.99,
@@ -29,6 +29,38 @@
   },
   "prognosen": [
     {
+      "id": "2026-12-24#1",
+      "datum": "2026-12-24",
+      "asset": "US-Dollar Index (DXY)",
+      "basiswert": "DXY",
+      "symbol": "DX-Y.NYB",
+      "ueberzeugung": "mittel",
+      "einstieg": 106.4,
+      "stop": 106.1,
+      "ziel": 108,
+      "gewinnEur": -1.25,
+      "verlustEur": 2.14,
+      "kette": "Anhaltende geopolitische Spannungen (Osteuropa, Naher Osten) → Globale Unsicherheit steigt → Kapitalflucht in sichere Häfen (USD) → Nachfrage nach USD steigt → DXY steigt. Zusätzlicher Rückenwind durch potenziell schwächere globale Konjunktur und Zinsdifferenzial.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
+    {
+      "id": "2026-12-24#2",
+      "datum": "2026-12-24",
+      "asset": "Bitcoin",
+      "basiswert": "Bitcoin",
+      "symbol": "BTC-USD",
+      "ueberzeugung": "niedrig",
+      "einstieg": 48500,
+      "stop": 46500,
+      "ziel": 53000,
+      "gewinnEur": 2.64,
+      "verlustEur": 4.06,
+      "kette": "Globale Unsicherheit und steigende Zinsen → Suche nach alternativen Wertaufbewahrungsmitteln → Bitcoin als 'digitales Gold' profitiert von breiterer Akzeptanz und potenzieller Kapitalflucht aus traditionellen Anlagen.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
+    {
       "id": "2026-12-23#1",
       "datum": "2026-12-23",
       "asset": "US-Dollar Index (DXY)",
@@ -42,7 +74,7 @@
       "verlustEur": 2.19,
       "kette": "Geopolitische Spannungen (Naher Osten, Osteuropa) → Globale Unsicherheit steigt → Kapitalflucht in sichere Häfen (USD) → Nachfrage nach USD steigt → DXY steigt.",
       "status": "offen",
-      "info": "Noch kein Handelstag seit der Prognose."
+      "info": "Einstieg noch nicht ausgelöst."
     },
     {
       "id": "2026-12-23#2",
@@ -57,8 +89,10 @@
       "gewinnEur": -0.35,
       "verlustEur": 2.55,
       "kette": "Geopolitische Unsicherheit und Rezessionsängste → Nachfrage nach 'sicheren Häfen' steigt → Gold als Wertaufbewahrungsmittel profitiert → Goldpreis steigt.",
-      "status": "offen",
-      "info": "Noch kein Handelstag seit der Prognose."
+      "status": "laeuft",
+      "seit": "2026-12-24",
+      "tage": 1,
+      "ergebnisEur": -1.61
     },
     {
       "id": "2026-12-22#1",
@@ -91,8 +125,8 @@
       "kette": "Konflikte und Angriffe auf Schifffahrt im Nahen Osten → Sorge um Angebotsunterbrechungen → Ölpreis steigt. Gleichzeitig kann dies die Inflation anheizen und die Konjunktur belasten.",
       "status": "laeuft",
       "seit": "2026-12-23",
-      "tage": 1,
-      "ergebnisEur": -2.68
+      "tage": 2,
+      "ergebnisEur": -2.97
     },
     {
       "id": "2026-12-21#1",
@@ -125,8 +159,8 @@
       "kette": "Angriffe auf Öltanker/Infrastruktur im Nahen Osten → Sorge um Angebotsunterbrechungen → Ölpreis steigt.",
       "status": "laeuft",
       "seit": "2026-12-22",
-      "tage": 2,
-      "ergebnisEur": -1.91
+      "tage": 3,
+      "ergebnisEur": -2.21
     },
     {
       "id": "2026-12-21#3",
@@ -143,8 +177,8 @@
       "kette": "Globale Unsicherheit/Rezessionsängste → Suche nach alternativen Wertaufbewahrungsmitteln → Potenzielle Nachfrage nach Bitcoin steigt (als 'digitales Gold').",
       "status": "laeuft",
       "seit": "2026-12-22",
-      "tage": 2,
-      "ergebnisEur": 0.42
+      "tage": 3,
+      "ergebnisEur": 1.62
     },
     {
       "id": "2026-12-20#1",
@@ -177,8 +211,8 @@
       "kette": "Angriffe auf Öltanker/Infrastruktur im Nahen Osten → Sorge um Angebotsunterbrechungen → Ölpreis steigt.",
       "status": "laeuft",
       "seit": "2026-12-21",
-      "tage": 3,
-      "ergebnisEur": -1.91
+      "tage": 4,
+      "ergebnisEur": -2.21
     },
     {
       "id": "2026-12-19#1",
@@ -195,8 +229,8 @@
       "kette": "Geopolitische Spannungen (Naher Osten, Osteuropa) → Globale Unsicherheit steigt → Kapitalflucht in sichere Häfen (USD) → Nachfrage nach USD steigt → DXY steigt. Zusätzlicher Rückenwind durch Zinsdifferenzial und Potenzial für schwächere globale Konjunktur.",
       "status": "laeuft",
       "seit": "2026-12-21",
-      "tage": 2,
-      "ergebnisEur": -1.99
+      "tage": 4,
+      "ergebnisEur": -2.03
     },
     {
       "id": "2026-12-19#2",
@@ -303,8 +337,8 @@
       "kette": "Geopolitische Krisen (Naher Osten, Osteuropa) → Globale Unsicherheit steigt → Kapitalflucht in sichere Häfen → Nachfrage nach USD steigt → DXY steigt. Zusätzlicher Rückenwind durch Zinsdifferenzial und Potenzial für schwächere globale Konjunktur.",
       "status": "laeuft",
       "seit": "2026-12-15",
-      "tage": 6,
-      "ergebnisEur": -1.77
+      "tage": 8,
+      "ergebnisEur": -1.82
     },
     {
       "id": "2026-12-14#2",
@@ -339,8 +373,8 @@
       "kette": "Geopolitische Spannungen (Naher Osten, Osteuropa) → Erhöhte globale Unsicherheit → Kapitalflucht in sichere Häfen (USD) → Nachfrage nach USD steigt → DXY steigt.",
       "status": "laeuft",
       "seit": "2026-12-14",
-      "tage": 7,
-      "ergebnisEur": -1.61
+      "tage": 9,
+      "ergebnisEur": -1.65
     },
     {
       "id": "2026-12-13#2",
@@ -391,8 +425,8 @@
       "kette": "Anhaltende geopolitische Krisen (Naher Osten, Russland/Ukraine) → Erhöhte globale Unsicherheit → Kapitalflucht in sichere Häfen → Steigende Nachfrage nach USD → DXY steigt.",
       "status": "laeuft",
       "seit": "2026-12-14",
-      "tage": 7,
-      "ergebnisEur": -1.66
+      "tage": 9,
+      "ergebnisEur": -1.7
     },
     {
       "id": "2026-12-12#2",
@@ -475,8 +509,8 @@
       "gewinnEur": 2.88,
       "verlustEur": 5.66,
       "kette": "Anhaltende geopolitische Spannungen (Russland/Ukraine, Naher Osten) → Sorge um Energieversorgungssicherheit → Kalte Wetterprognosen → Saisonale Nachfrage steigt → Erdgaspreis steigt.",
-      "status": "offen",
-      "info": "Einstieg noch nicht ausgelöst."
+      "status": "nicht_ausgeloest",
+      "info": "Einstieg innerhalb von 10 Handelstagen nie erreicht."
     },
     {
       "id": "2026-12-10#3",
