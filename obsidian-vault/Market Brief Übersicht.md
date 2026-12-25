@@ -2,6 +2,7 @@
 
 | Tag | Entscheidung | Top-Idee | Thema |
 |---|---|---|---|
+| [[2026-12-25]] | WARTEN | Bitcoin | Die Märkte zeigen sich nervös, mit einer Flucht in den US-Dollar als sicherem Hafen, währe |
 | [[2026-12-24]] | JA | US-Dollar Index (DXY) | Die Märkte reagieren nervös auf anhaltende geopolitische Risiken und die jüngsten Inflatio |
 | [[2026-12-23]] | JA | US-Dollar Index (DXY) | Angst dominiert die Märkte (Fear & Greed 10/100), was zu einer Flucht in den US-Dollar füh |
 | [[2026-12-22]] | JA | US-Dollar Index (DXY) | Die Märkte sind aktuell von Angst geprägt (Fear & Greed 12/100), was zu einer Flucht in de |
