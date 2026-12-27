@@ -1,14 +1,14 @@
 {
-  "stand": "2026-12-26T11:28:00.071Z",
+  "stand": "2026-12-27T11:37:07.452Z",
   "budget": 50,
   "zusammenfassung": {
-    "gesamt": 148,
+    "gesamt": 151,
     "geschlossen": 104,
     "ziel": 36,
     "stop": 68,
     "abgelaufen": 0,
     "nichtAusgeloest": 22,
-    "laufend": 22,
+    "laufend": 25,
     "trefferquote": 34.62,
     "summeEur": -201.63,
     "schnittEur": -1.94,
@@ -28,6 +28,54 @@
     }
   },
   "prognosen": [
+    {
+      "id": "2026-12-27#1",
+      "datum": "2026-12-27",
+      "asset": "US-Dollar Index (DXY)",
+      "basiswert": "DXY",
+      "symbol": "DX-Y.NYB",
+      "ueberzeugung": "hoch",
+      "einstieg": 106.2,
+      "stop": 105.9,
+      "ziel": 107.5,
+      "gewinnEur": -1.39,
+      "verlustEur": 2.14,
+      "kette": "Geopolitische Unsicherheit (Naher Osten, Osteuropa) → Flucht in sichere Häfen → Nachfrage nach USD steigt → DXY steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
+    {
+      "id": "2026-12-27#2",
+      "datum": "2026-12-27",
+      "asset": "Kupfer",
+      "basiswert": "Kupfer",
+      "symbol": "HG=F",
+      "ueberzeugung": "mittel",
+      "einstieg": 5.55,
+      "stop": 5.35,
+      "ziel": 6,
+      "gewinnEur": 2.05,
+      "verlustEur": 3.8,
+      "kette": "Schließung einer großen Kupfermine in Chile → Kupferangebot sinkt → Kupferpreis steigt → Nachfrage durch grüne Technologie und Industrie bleibt stark → Kupferpreis steigt weiter.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
+    {
+      "id": "2026-12-27#3",
+      "datum": "2026-12-27",
+      "asset": "Ethereum",
+      "basiswert": "Ethereum",
+      "symbol": "ETH-USD",
+      "ueberzeugung": "niedrig",
+      "einstieg": 1620,
+      "stop": 1500,
+      "ziel": 1850,
+      "gewinnEur": 5.1,
+      "verlustEur": 5.7,
+      "kette": "Globale Unsicherheit und Suche nach alternativen Anlagen → Potenzielle Kapitalflucht aus traditionellen Märkten → Bitcoin und Ethereum als 'digitale Werte' profitieren → Ethereum-Preis steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
     {
       "id": "2026-12-26#1",
       "datum": "2026-12-26",
@@ -74,7 +122,7 @@
       "verlustEur": 4.04,
       "kette": "Globale Unsicherheit und Rezessionsängste → Suche nach alternativen Wertaufbewahrungsmitteln → Bitcoin als 'digitales Gold' profitiert von breiterer Akzeptanz und potenzieller Kapitalflucht aus traditionellen Anlagen.",
       "status": "offen",
-      "info": "Noch kein Handelstag seit der Prognose."
+      "info": "Einstieg noch nicht ausgelöst."
     },
     {
       "id": "2026-12-25#1",
@@ -91,8 +139,8 @@
       "kette": "Geopolitische Spannungen + Rezessionsängste → Flucht in alternative Wertaufbewahrungsmittel → Bitcoin als 'digitales Gold' profitiert von breiterer Akzeptanz und potenzieller Kapitalflucht aus traditionellen Anlagen.",
       "status": "laeuft",
       "seit": "2026-12-26",
-      "tage": 1,
-      "ergebnisEur": -2.27
+      "tage": 2,
+      "ergebnisEur": -1.77
     },
     {
       "id": "2026-12-25#2",
@@ -174,7 +222,7 @@
       "status": "laeuft",
       "seit": "2026-12-24",
       "tage": 1,
-      "ergebnisEur": -1.77
+      "ergebnisEur": -1.7
     },
     {
       "id": "2026-12-22#1",
@@ -208,7 +256,7 @@
       "status": "laeuft",
       "seit": "2026-12-23",
       "tage": 2,
-      "ergebnisEur": -3.11
+      "ergebnisEur": -3.29
     },
     {
       "id": "2026-12-21#1",
@@ -242,7 +290,7 @@
       "status": "laeuft",
       "seit": "2026-12-22",
       "tage": 3,
-      "ergebnisEur": -2.35
+      "ergebnisEur": -2.53
     },
     {
       "id": "2026-12-21#3",
@@ -294,7 +342,7 @@
       "status": "laeuft",
       "seit": "2026-12-21",
       "tage": 4,
-      "ergebnisEur": -2.35
+      "ergebnisEur": -2.53
     },
     {
       "id": "2026-12-19#1",
