@@ -2,6 +2,7 @@
 
 | Tag | Entscheidung | Top-Idee | Thema |
 |---|---|---|---|
+| [[2026-12-28]] | JA | US-Dollar Index | Die Märkte sind angespannt: Geopolitische Spannungen und Rezessionsängste dominieren, währ |
 | [[2026-12-27]] | JA | US-Dollar Index (DXY) | Die Märkte zeigen sich angespannt, mit einer Flucht in den US-Dollar als sicherem Hafen, w |
 | [[2026-12-26]] | JA | US-Dollar Index | Die Märkte zeigen gemischte Signale: Geopolitische Unsicherheiten stützen den US-Dollar, w |
 | [[2026-12-25]] | WARTEN | Bitcoin | Die Märkte zeigen sich nervös, mit einer Flucht in den US-Dollar als sicherem Hafen, währe |
