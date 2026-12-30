@@ -2,6 +2,7 @@
 
 | Tag | Entscheidung | Top-Idee | Thema |
 |---|---|---|---|
+| [[2026-12-30]] | JA | US-Dollar Index | Die Märkte zeigen sich nervös und reagieren sensibel auf geopolitische Entwicklungen. Der  |
 | [[2026-12-29]] | WARTEN | Gold | Der Gesamtmarkt zeigt sich nach den geopolitischen Schocks der Vorwochen in einer nervösen |
 | [[2026-12-28]] | JA | US-Dollar Index | Die Märkte sind angespannt: Geopolitische Spannungen und Rezessionsängste dominieren, währ |
 | [[2026-12-27]] | JA | US-Dollar Index (DXY) | Die Märkte zeigen sich angespannt, mit einer Flucht in den US-Dollar als sicherem Hafen, w |
