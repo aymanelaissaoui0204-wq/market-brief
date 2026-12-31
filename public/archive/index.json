@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-31",
+    "datum": "Donnerstag, 31. Dezember 2026",
+    "analyseOk": true,
+    "thema": "Die Märkte zeigen sich angespannt, mit einem US-Dollar, der von geopolitischen Unsicherheiten profitiert, während Rohstoffpreise auf drohende Konflikte reagiere",
+    "entscheidung": "JA",
+    "top": "Öl",
+    "fg": 19,
+    "news": 20,
+    "chancen": 3
+  },
+  {
     "date": "2026-12-30",
     "datum": "Mittwoch, 30. Dezember 2026",
     "analyseOk": true,
