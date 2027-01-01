@@ -1,5 +1,16 @@
 [
   {
+    "date": "2027-01-01",
+    "datum": "Freitag, 1. Januar 2027",
+    "analyseOk": true,
+    "thema": "Die Märkte zeigen sich uneinheitlich, mit einer starken Erholung bei Kupfer, während der US-Dollar leicht nachgibt und die Zinsen steigen. Die geopolitischen Sp",
+    "entscheidung": "JA",
+    "top": "Kupfer",
+    "fg": 19,
+    "news": 5,
+    "chancen": 3
+  },
+  {
     "date": "2026-12-31",
     "datum": "Donnerstag, 31. Dezember 2026",
     "analyseOk": true,

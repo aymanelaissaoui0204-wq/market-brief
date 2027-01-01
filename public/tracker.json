@@ -1,33 +1,49 @@
 {
-  "stand": "2026-12-31T12:53:32.242Z",
+  "stand": "2027-01-01T13:26:44.485Z",
   "budget": 50,
   "zusammenfassung": {
-    "gesamt": 157,
-    "geschlossen": 113,
-    "ziel": 38,
-    "stop": 75,
+    "gesamt": 158,
+    "geschlossen": 118,
+    "ziel": 42,
+    "stop": 76,
     "abgelaufen": 0,
     "nichtAusgeloest": 25,
-    "laufend": 19,
-    "trefferquote": 33.63,
-    "summeEur": -226.94,
-    "schnittEur": -2.01,
+    "laufend": 15,
+    "trefferquote": 35.59,
+    "summeEur": -232.09,
+    "schnittEur": -1.97,
     "proStufe": {
       "mittel": {
-        "n": 66,
-        "ziel": 17
+        "n": 68,
+        "ziel": 18
       },
       "niedrig": {
         "n": 16,
         "ziel": 4
       },
       "hoch": {
-        "n": 31,
-        "ziel": 17
+        "n": 34,
+        "ziel": 20
       }
     }
   },
   "prognosen": [
+    {
+      "id": "2027-01-01#1",
+      "datum": "2027-01-01",
+      "asset": "Kupfer",
+      "basiswert": "Kupfer",
+      "symbol": "HG=F",
+      "ueberzeugung": "mittel",
+      "einstieg": 5.95,
+      "stop": 5.7,
+      "ziel": 6.5,
+      "gewinnEur": 2.62,
+      "verlustEur": 4.1,
+      "kette": "Anzeichen für globale Konjunkturerholung → Steigende Industrieproduktion → Erhöhte Nachfrage nach Kupfer → Kupferpreis steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
     {
       "id": "2026-12-31#1",
       "datum": "2026-12-31",
@@ -76,7 +92,7 @@
       "status": "laeuft",
       "seit": "2026-12-31",
       "tage": 1,
-      "ergebnisEur": -1.92
+      "ergebnisEur": -1.75
     },
     {
       "id": "2026-12-29#1",
@@ -91,8 +107,10 @@
       "gewinnEur": 0.04,
       "verlustEur": 3.29,
       "kette": "Geopolitische Spannungen (Kuba/Naher Osten) + tiefer Fear & Greed Index (12) → Flucht in sichere Häfen → Physische Nachfrage nach Edelmetallen steigt → Goldpreis zieht an",
-      "status": "offen",
-      "info": "Einstieg noch nicht ausgelöst."
+      "status": "laeuft",
+      "seit": "2026-12-31",
+      "tage": 1,
+      "ergebnisEur": -2.09
     },
     {
       "id": "2026-12-28#1",
@@ -110,7 +128,7 @@
       "status": "laeuft",
       "seit": "2026-12-29",
       "tage": 3,
-      "ergebnisEur": -1.69
+      "ergebnisEur": -1.51
     },
     {
       "id": "2026-12-28#2",
@@ -125,8 +143,10 @@
       "gewinnEur": -0.47,
       "verlustEur": 3.23,
       "kette": "US-Angriff auf Kuba und globale Spannungen → Sorge vor weiterer Eskalation im Nahen Osten und Unterbrechung von Energieflüssen → Erwartung von Angebotsknappheit → Ölpreis steigt kurzfristig.",
-      "status": "offen",
-      "info": "Einstieg noch nicht ausgelöst."
+      "status": "stop",
+      "am": "2026-12-31",
+      "tage": 1,
+      "ergebnisEur": -3.23
     },
     {
       "id": "2026-12-27#1",
@@ -141,10 +161,10 @@
       "gewinnEur": -1.39,
       "verlustEur": 2.14,
       "kette": "Geopolitische Unsicherheit (Naher Osten, Osteuropa) → Flucht in sichere Häfen → Nachfrage nach USD steigt → DXY steigt.",
-      "status": "laeuft",
-      "seit": "2026-12-28",
+      "status": "ziel",
+      "am": "2026-12-31",
       "tage": 4,
-      "ergebnisEur": -1.59
+      "ergebnisEur": -1.39
     },
     {
       "id": "2026-12-27#2",
@@ -159,8 +179,10 @@
       "gewinnEur": 2.05,
       "verlustEur": 3.8,
       "kette": "Schließung einer großen Kupfermine in Chile → Kupferangebot sinkt → Kupferpreis steigt → Nachfrage durch grüne Technologie und Industrie bleibt stark → Kupferpreis steigt weiter.",
-      "status": "offen",
-      "info": "Einstieg noch nicht ausgelöst."
+      "status": "ziel",
+      "am": "2026-12-31",
+      "tage": 1,
+      "ergebnisEur": 2.05
     },
     {
       "id": "2026-12-27#3",
@@ -177,8 +199,8 @@
       "kette": "Globale Unsicherheit und Suche nach alternativen Anlagen → Potenzielle Kapitalflucht aus traditionellen Märkten → Bitcoin und Ethereum als 'digitale Werte' profitieren → Ethereum-Preis steigt.",
       "status": "laeuft",
       "seit": "2026-12-31",
-      "tage": 1,
-      "ergebnisEur": -1.48
+      "tage": 2,
+      "ergebnisEur": -1.95
     },
     {
       "id": "2026-12-26#1",
@@ -193,10 +215,10 @@
       "gewinnEur": -1.36,
       "verlustEur": 2.12,
       "kette": "Anhaltende geopolitische Spannungen (Naher Osten, Osteuropa) → Globale Unsicherheit steigt → Kapitalflucht in sichere Häfen (USD) → Nachfrage nach USD steigt → DXY steigt.",
-      "status": "laeuft",
-      "seit": "2026-12-28",
+      "status": "ziel",
+      "am": "2026-12-31",
       "tage": 4,
-      "ergebnisEur": -1.57
+      "ergebnisEur": -1.36
     },
     {
       "id": "2026-12-26#2",
@@ -231,8 +253,8 @@
       "kette": "Globale Unsicherheit und Rezessionsängste → Suche nach alternativen Wertaufbewahrungsmitteln → Bitcoin als 'digitales Gold' profitiert von breiterer Akzeptanz und potenzieller Kapitalflucht aus traditionellen Anlagen.",
       "status": "laeuft",
       "seit": "2026-12-27",
-      "tage": 5,
-      "ergebnisEur": -0.05
+      "tage": 6,
+      "ergebnisEur": -1.51
     },
     {
       "id": "2026-12-25#1",
@@ -249,8 +271,8 @@
       "kette": "Geopolitische Spannungen + Rezessionsängste → Flucht in alternative Wertaufbewahrungsmittel → Bitcoin als 'digitales Gold' profitiert von breiterer Akzeptanz und potenzieller Kapitalflucht aus traditionellen Anlagen.",
       "status": "laeuft",
       "seit": "2026-12-26",
-      "tage": 6,
-      "ergebnisEur": -0.58
+      "tage": 7,
+      "ergebnisEur": -2.02
     },
     {
       "id": "2026-12-25#2",
@@ -303,8 +325,8 @@
       "kette": "Globale Unsicherheit und steigende Zinsen → Suche nach alternativen Wertaufbewahrungsmitteln → Bitcoin als 'digitales Gold' profitiert von breiterer Akzeptanz und potenzieller Kapitalflucht aus traditionellen Anlagen.",
       "status": "laeuft",
       "seit": "2026-12-28",
-      "tage": 4,
-      "ergebnisEur": 0.48
+      "tage": 5,
+      "ergebnisEur": -0.99
     },
     {
       "id": "2026-12-23#1",
@@ -322,7 +344,7 @@
       "status": "laeuft",
       "seit": "2026-12-29",
       "tage": 3,
-      "ergebnisEur": -1.74
+      "ergebnisEur": -1.56
     },
     {
       "id": "2026-12-23#2",
@@ -358,7 +380,7 @@
       "status": "laeuft",
       "seit": "2026-12-29",
       "tage": 3,
-      "ergebnisEur": -1.74
+      "ergebnisEur": -1.56
     },
     {
       "id": "2026-12-22#2",
@@ -394,7 +416,7 @@
       "status": "laeuft",
       "seit": "2026-12-29",
       "tage": 3,
-      "ergebnisEur": -1.74
+      "ergebnisEur": -1.56
     },
     {
       "id": "2026-12-21#2",
@@ -448,7 +470,7 @@
       "status": "laeuft",
       "seit": "2026-12-29",
       "tage": 3,
-      "ergebnisEur": -1.74
+      "ergebnisEur": -1.56
     },
     {
       "id": "2026-12-20#2",
@@ -484,7 +506,7 @@
       "status": "laeuft",
       "seit": "2026-12-21",
       "tage": 8,
-      "ergebnisEur": -1.64
+      "ergebnisEur": -1.46
     },
     {
       "id": "2026-12-19#2",
@@ -589,10 +611,10 @@
       "gewinnEur": -1.22,
       "verlustEur": 2.17,
       "kette": "Geopolitische Krisen (Naher Osten, Osteuropa) → Globale Unsicherheit steigt → Kapitalflucht in sichere Häfen → Nachfrage nach USD steigt → DXY steigt. Zusätzlicher Rückenwind durch Zinsdifferenzial und Potenzial für schwächere globale Konjunktur.",
-      "status": "laeuft",
-      "seit": "2026-12-15",
+      "status": "ziel",
+      "am": "2026-12-31",
       "tage": 12,
-      "ergebnisEur": -1.43
+      "ergebnisEur": -1.22
     },
     {
       "id": "2026-12-14#2",

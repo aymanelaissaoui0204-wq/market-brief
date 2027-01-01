@@ -2,6 +2,7 @@
 
 | Tag | Entscheidung | Top-Idee | Thema |
 |---|---|---|---|
+| [[2027-01-01]] | JA | Kupfer | Die Märkte zeigen sich uneinheitlich, mit einer starken Erholung bei Kupfer, während der U |
 | [[2026-12-31]] | JA | Öl | Die Märkte zeigen sich angespannt, mit einem US-Dollar, der von geopolitischen Unsicherhei |
 | [[2026-12-30]] | JA | US-Dollar Index | Die Märkte zeigen sich nervös und reagieren sensibel auf geopolitische Entwicklungen. Der  |
 | [[2026-12-29]] | WARTEN | Gold | Der Gesamtmarkt zeigt sich nach den geopolitischen Schocks der Vorwochen in einer nervösen |
