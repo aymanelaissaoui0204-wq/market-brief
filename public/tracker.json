@@ -1,24 +1,24 @@
 {
-  "stand": "2027-01-01T13:26:44.485Z",
+  "stand": "2027-01-02T11:58:00.709Z",
   "budget": 50,
   "zusammenfassung": {
-    "gesamt": 158,
-    "geschlossen": 118,
+    "gesamt": 161,
+    "geschlossen": 120,
     "ziel": 42,
-    "stop": 76,
+    "stop": 78,
     "abgelaufen": 0,
     "nichtAusgeloest": 25,
-    "laufend": 15,
-    "trefferquote": 35.59,
-    "summeEur": -232.09,
-    "schnittEur": -1.97,
+    "laufend": 16,
+    "trefferquote": 35,
+    "summeEur": -240.15,
+    "schnittEur": -2,
     "proStufe": {
       "mittel": {
-        "n": 68,
+        "n": 69,
         "ziel": 18
       },
       "niedrig": {
-        "n": 16,
+        "n": 17,
         "ziel": 4
       },
       "hoch": {
@@ -28,6 +28,54 @@
     }
   },
   "prognosen": [
+    {
+      "id": "2027-01-02#1",
+      "datum": "2027-01-02",
+      "asset": "Öl",
+      "basiswert": "Öl",
+      "symbol": "CL=F",
+      "ueberzeugung": "hoch",
+      "einstieg": 83,
+      "stop": 79,
+      "ziel": 90,
+      "gewinnEur": 2.22,
+      "verlustEur": 4.41,
+      "kette": "Geopolitische Eskalation im Nahen Osten → Angebotsverknappung und Lieferrisiken bei Öl �� Steigende Ölpreise.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
+    {
+      "id": "2027-01-02#2",
+      "datum": "2027-01-02",
+      "asset": "US-Dollar Index",
+      "basiswert": "DXY",
+      "symbol": "DX-Y.NYB",
+      "ueberzeugung": "hoch",
+      "einstieg": 107.5,
+      "stop": 107,
+      "ziel": 108.5,
+      "gewinnEur": -1.53,
+      "verlustEur": 2.23,
+      "kette": "Erhöhte geopolitische Unsicherheit im Nahen Osten und weltweit → Kapitalflucht in sichere Häfen → Stärkere Nachfrage nach US-Dollar → DXY steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
+    {
+      "id": "2027-01-02#3",
+      "datum": "2027-01-02",
+      "asset": "Bitcoin",
+      "basiswert": "Bitcoin",
+      "symbol": "BTC-USD",
+      "ueberzeugung": "mittel",
+      "einstieg": 47500,
+      "stop": 45500,
+      "ziel": 52000,
+      "gewinnEur": 2.74,
+      "verlustEur": 4.11,
+      "kette": "Zunehmende globale Unsicherheit und potenzielle Kapitalflucht aus traditionellen Märkten → Bitcoin als 'digitales Gold' und alternative Wertanlage profitiert → Bitcoin-Preis steigt.",
+      "status": "offen",
+      "info": "Noch kein Handelstag seit der Prognose."
+    },
     {
       "id": "2027-01-01#1",
       "datum": "2027-01-01",
@@ -199,8 +247,8 @@
       "kette": "Globale Unsicherheit und Suche nach alternativen Anlagen → Potenzielle Kapitalflucht aus traditionellen Märkten → Bitcoin und Ethereum als 'digitale Werte' profitieren → Ethereum-Preis steigt.",
       "status": "laeuft",
       "seit": "2026-12-31",
-      "tage": 2,
-      "ergebnisEur": -1.95
+      "tage": 3,
+      "ergebnisEur": -4.79
     },
     {
       "id": "2026-12-26#1",
@@ -251,10 +299,10 @@
       "gewinnEur": 2.08,
       "verlustEur": 4.04,
       "kette": "Globale Unsicherheit und Rezessionsängste → Suche nach alternativen Wertaufbewahrungsmitteln → Bitcoin als 'digitales Gold' profitiert von breiterer Akzeptanz und potenzieller Kapitalflucht aus traditionellen Anlagen.",
-      "status": "laeuft",
-      "seit": "2026-12-27",
-      "tage": 6,
-      "ergebnisEur": -1.51
+      "status": "stop",
+      "am": "2027-01-02",
+      "tage": 7,
+      "ergebnisEur": -4.04
     },
     {
       "id": "2026-12-25#1",
@@ -269,10 +317,10 @@
       "gewinnEur": 3.56,
       "verlustEur": 4.02,
       "kette": "Geopolitische Spannungen + Rezessionsängste → Flucht in alternative Wertaufbewahrungsmittel → Bitcoin als 'digitales Gold' profitiert von breiterer Akzeptanz und potenzieller Kapitalflucht aus traditionellen Anlagen.",
-      "status": "laeuft",
-      "seit": "2026-12-26",
+      "status": "stop",
+      "am": "2027-01-01",
       "tage": 7,
-      "ergebnisEur": -2.02
+      "ergebnisEur": -4.02
     },
     {
       "id": "2026-12-25#2",
@@ -325,8 +373,8 @@
       "kette": "Globale Unsicherheit und steigende Zinsen → Suche nach alternativen Wertaufbewahrungsmitteln → Bitcoin als 'digitales Gold' profitiert von breiterer Akzeptanz und potenzieller Kapitalflucht aus traditionellen Anlagen.",
       "status": "laeuft",
       "seit": "2026-12-28",
-      "tage": 5,
-      "ergebnisEur": -0.99
+      "tage": 6,
+      "ergebnisEur": -3.43
     },
     {
       "id": "2026-12-23#1",

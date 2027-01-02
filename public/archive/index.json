@@ -1,5 +1,16 @@
 [
   {
+    "date": "2027-01-02",
+    "datum": "Samstag, 2. Januar 2027",
+    "analyseOk": true,
+    "thema": "Die Märkte reagieren nervös auf die Eskalation im Nahen Osten. Geopolitische Unsicherheit dominiert, was zu einer Flucht in sichere Häfen wie den US-Dollar führ",
+    "entscheidung": "JA",
+    "top": "Öl",
+    "fg": 12,
+    "news": 20,
+    "chancen": 3
+  },
+  {
     "date": "2027-01-01",
     "datum": "Freitag, 1. Januar 2027",
     "analyseOk": true,
